@@ -1,6 +1,7 @@
 import StyleDictionary from 'style-dictionary';
 import {
   collectionKey,
+  comparePaths,
   cssName,
   cssValue,
   isFigmaOnly,
@@ -71,7 +72,9 @@ function layerFormat({ dictionary, options }: any): string {
         declaration: `    --${cssName(path)}${nameSuffix}: ${cssValue(raw, index!)};`,
       };
     })
-    .filter((entry: Declaration | null): entry is Declaration => entry !== null);
+    .filter((entry: Declaration | null): entry is Declaration => entry !== null)
+    .sort((left: Declaration, right: Declaration) =>
+      comparePaths(left.path, right.path));
 
   if (!groupBy) {
     const declarations = entries.map((entry) => entry.declaration).join('\n');
