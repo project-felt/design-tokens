@@ -50,19 +50,21 @@ function schemeLayer(light: string, dark: string): string {
 
 /**
  * Combines generated base layers into `global.css`.
+ * @param layers - Generated base layer fragments, relative to `dist/css/`, in
+ *   declaration order.
  * @returns Nothing. Writes generated files to `dist/css/`.
  */
-export function postProcess(): void {
-  const primitive = stripHeader(read('./dist/css/.layers/primitive.css'));
-  const unit = stripHeader(read('./dist/css/.layers/unit.css'));
-  const motion = stripHeader(read('./dist/css/.layers/motion.css'));
+export function postProcess(layers: string[]): void {
+  const base = layers
+    .map((layer) => stripHeader(read(`./dist/css/${layer}`)))
+    .join('\n\n');
   const light = stripHeader(read('./dist/css/.scheme/light.css'));
   const dark = stripHeader(read('./dist/css/.scheme/dark.css'));
   const scheme = schemeLayer(light, dark);
 
   writeFileSync(
     './dist/css/global.css',
-    `${header}\n\n@layer ${layerOrder};\n\n${primitive}\n\n${unit}\n\n${motion}\n\n${light}\n\n${dark}\n\n${scheme}`,
+    `${header}\n\n@layer ${layerOrder};\n\n${base}\n\n${light}\n\n${dark}\n\n${scheme}`,
   );
 
   rmSync('./dist/css/.layers', { recursive: true, force: true });

@@ -9,31 +9,42 @@ rmSync('./dist/css', { recursive: true, force: true });
 
 const config = loadConfig();
 const index = buildIndex(config);
+const layers = [];
 
 for (const collection of config.base) {
+  // Density collections feed the density variants only; their Default values
+  // would just repeat the semantic defaults in global.css.
+  if (collection.role === 'density') continue;
+
   if (collection.role === 'primitive') {
     const mode = collection.sources[0];
+    const destination = '.layers/primitive.css';
     await buildLayer(index, {
       collection: collection.name,
       mode: mode.name,
       file: mode.file,
-      destination: '.layers/primitive.css',
+      destination,
       layerName: 'primitive',
       groupBy: 1,
     });
+    layers.push(destination);
     continue;
   }
 
   if (collection.role === 'motion' || collection.role === 'unit') {
     const mode = collection.sources[0];
+    // One fragment per collection: several base collections can share a role,
+    // and a fixed destination would let the last one overwrite the others.
+    const destination = `.layers/${collection.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}.css`;
     await buildLayer(index, {
       collection: collection.name,
       mode: mode.name,
       file: mode.file,
-      destination: `.layers/${collection.role}.css`,
+      destination,
       layerName: collection.role === 'unit' ? 'semantic' : `semantic.${collection.role}`,
       groupBy: collection.role === 'unit' ? 2 : undefined,
     });
+    layers.push(destination);
     continue;
   }
 
@@ -55,7 +66,7 @@ for (const collection of config.base) {
   }
 }
 
-postProcess();
+postProcess(layers);
 
 const emitted = emitVariants(config, index);
 
