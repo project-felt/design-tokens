@@ -530,26 +530,16 @@ export function rawValue(path: string[], value: unknown, type?: string): string 
   return JSON.stringify(value) ?? '';
 }
 
-export type CssValueOptions = {
-  /**
-   * Rewrites a referenced custom-property name. Namespaced planes use this to
-   * point references at their own plane-specific definitions.
-   */
-  reference?: (name: string) => string;
-};
-
 const referenceName = (
   token: Token,
   index: TokenIndex,
   reference: string,
-  rewrite?: (name: string) => string,
 ): string => {
   const path = toPath(reference);
   if (!index.knownPaths.has(tokenKey(path))) {
     throw new Error(`${token.file}:${token.line} ${token.key}: unknown reference "${reference}"`);
   }
-  const name = cssName(path);
-  return `var(--${rewrite ? rewrite(name) : name})`;
+  return `var(--${cssName(path)})`;
 };
 
 /**
@@ -582,15 +572,9 @@ export function tokenReferences(token: Token): string[] {
  * every semantic token must terminate at a primitive.
  * @param token - Indexed token.
  * @param index - Token index.
- * @param options - Optional reference rewriting for namespaced planes.
  * @returns CSS value text.
  */
-export function cssValue(
-  token: Token,
-  index: TokenIndex,
-  options?: CssValueOptions,
-): string {
-  const rewrite = options?.reference;
+export function cssValue(token: Token, index: TokenIndex): string {
   if (token.isPrimitive) return rawValue(token.path, token.token.$value, token.token.$type);
 
   const composition = composed(token.token);
@@ -601,15 +585,10 @@ export function cssValue(
         `${token.file}:${token.line} ${token.key}: composedColor colorArg must be an alias`,
       );
     }
-    const colorRef = referenceName(token, index, colorArg.alias.targetVariableName, rewrite);
+    const colorRef = referenceName(token, index, colorArg.alias.targetVariableName);
     const opacityArg = composition.opacityArg;
     if (opacityArg?.type === 'alias') {
-      const opacityRef = referenceName(
-        token,
-        index,
-        opacityArg.alias.targetVariableName,
-        rewrite,
-      );
+      const opacityRef = referenceName(token, index, opacityArg.alias.targetVariableName);
       return `color-mix(in srgb, ${colorRef} calc(${opacityRef} * 1%), transparent)`;
     }
     const opacity = Number(opacityArg?.value);
@@ -621,10 +600,10 @@ export function cssValue(
   }
 
   const reference = dtcgReference(token.token);
-  if (reference) return referenceName(token, index, reference, rewrite);
+  if (reference) return referenceName(token, index, reference);
 
   const alias = aliasTarget(token.token);
-  if (alias) return referenceName(token, index, alias, rewrite);
+  if (alias) return referenceName(token, index, alias);
 
   if (isColor(token.token)) {
     throw new Error(
