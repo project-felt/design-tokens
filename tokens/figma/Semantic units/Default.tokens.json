@@ -49,9 +49,9 @@
               "value": 8,
               "unit": "px"
             },
-            "$description": "Use to set the border radius of a form elements such as text input or custom select dropdown toggles. Do not use for buttons or CTAs; use border.radius.action.",
+            "$description": "Use to set the border radius of a form elements such as text input or custom select dropdown toggles. Do not use for buttons or CTAs; use border.radius.action. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/border/radius/interactive/form-element.",
             "$extensions": {
-              "com.figma.variableId": "VariableID:2789:206",
+              "com.figma.variableId": "VariableID:4185:23",
               "com.figma.scopes": [
                 "CORNER_RADIUS"
               ],
@@ -70,9 +70,9 @@
             "value": 24,
             "unit": "px"
           },
-          "$description": "Use to set a large corner radius (e.g., modals and page containers). Always check for a more specific radius token (border.radius.action, border.radius.control, border.radius.pill) before applying this generic radius. Do not use for buttons; use border.radius.action.",
+          "$description": "Use to set a large corner radius (e.g., modals and page containers). Always check for a more specific radius token (border.radius.action, border.radius.control, border.radius.pill) before applying this generic radius. Do not use for buttons; use border.radius.action. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/border/radius/lg.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2136:347",
+            "com.figma.variableId": "VariableID:4185:22",
             "com.figma.scopes": [
               "CORNER_RADIUS"
             ],
@@ -90,9 +90,9 @@
             "value": 16,
             "unit": "px"
           },
-          "$description": "Use to set a moderately rounded corner radius (e.g., cards and tiles). Always check for a more specific radius token (border.radius.action, border.radius.control) before applying this generic radius.",
+          "$description": "Use to set a moderately rounded corner radius (e.g., cards and tiles). Always check for a more specific radius token (border.radius.action, border.radius.control) before applying this generic radius. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/border/radius/md.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2136:346",
+            "com.figma.variableId": "VariableID:4185:21",
             "com.figma.scopes": [
               "CORNER_RADIUS"
             ],
@@ -150,9 +150,9 @@
             "value": 8,
             "unit": "px"
           },
-          "$description": "Use to set a slightly rounded corner radius (e.g., menu items). Always check for a more specific radius token (border.radius.action, border.radius.control) before applying this generic radius.",
+          "$description": "Use to set a slightly rounded corner radius (e.g., menu items). Always check for a more specific radius token (border.radius.action, border.radius.control) before applying this generic radius. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/border/radius/sm.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2136:345",
+            "com.figma.variableId": "VariableID:4185:20",
             "com.figma.scopes": [
               "CORNER_RADIUS"
             ],
@@ -170,9 +170,9 @@
             "value": 4,
             "unit": "px"
           },
-          "$description": "Use to set a very slightly rounded corner radius (e.g., code snippets). Always check for a more specific radius token (border.radius.action, border.radius.control) before applying this generic radius.",
+          "$description": "Use to set a very slightly rounded corner radius (e.g., code snippets). Always check for a more specific radius token (border.radius.action, border.radius.control) before applying this generic radius. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/border/radius/xs.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2136:344",
+            "com.figma.variableId": "VariableID:4185:19",
             "com.figma.scopes": [
               "CORNER_RADIUS"
             ],
@@ -435,9 +435,9 @@
               "value": 18,
               "unit": "px"
             },
-            "$description": "Use to set the font size for large body text (e.g., lead paragraphs). Do not use for headings; use font.size.heading.*. Prefer font.size.body.md for standard body copy.",
+            "$description": "Use to set the font size for large body text (e.g., lead paragraphs). Do not use for headings; use font.size.heading.*. Prefer font.size.body.md for standard body copy. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/font/size/body/lg.",
             "$extensions": {
-              "com.figma.variableId": "VariableID:2136:353",
+              "com.figma.variableId": "VariableID:4185:26",
               "com.figma.scopes": [
                 "FONT_SIZE"
               ],
@@ -455,9 +455,9 @@
               "value": 16,
               "unit": "px"
             },
-            "$description": "Use to set the font size for medium (default) body text. Do not use for headings; use font.size.heading.*. Use font.size.body.sm or font.size.body.lg when you need smaller or larger body copy.",
+            "$description": "Use to set the font size for medium (default) body text. Do not use for headings; use font.size.heading.*. Use font.size.body.sm or font.size.body.lg when you need smaller or larger body copy. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/font/size/body/md.",
             "$extensions": {
-              "com.figma.variableId": "VariableID:2136:352",
+              "com.figma.variableId": "VariableID:4185:25",
               "com.figma.scopes": [
                 "FONT_SIZE"
               ],
@@ -475,9 +475,9 @@
               "value": 14,
               "unit": "px"
             },
-            "$description": "Use to set the font size for small body text (e.g., helper text, compact metadata). Do not use for headings; use font.size.heading.*. Prefer font.size.body.md for standard body copy.",
+            "$description": "Use to set the font size for small body text (e.g., helper text, compact metadata). Do not use for headings; use font.size.heading.*. Prefer font.size.body.md for standard body copy. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/font/size/body/sm.",
             "$extensions": {
-              "com.figma.variableId": "VariableID:2136:351",
+              "com.figma.variableId": "VariableID:4185:24",
               "com.figma.scopes": [
                 "FONT_SIZE"
               ],
@@ -497,9 +497,9 @@
               "value": 24,
               "unit": "px"
             },
-            "$description": "Use to set the font size for large heading text. Do not use for body copy; use font.size.body.*. Pair with font.family.heading and font.line-height.heading.",
+            "$description": "Use to set the font size for large heading text. Do not use for body copy; use font.size.body.*. Pair with font.family.heading and font.line-height.heading. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/font/size/heading/lg.",
             "$extensions": {
-              "com.figma.variableId": "VariableID:2136:357",
+              "com.figma.variableId": "VariableID:4185:30",
               "com.figma.scopes": [
                 "FONT_SIZE"
               ],
@@ -517,9 +517,9 @@
               "value": 20,
               "unit": "px"
             },
-            "$description": "Use to set the font size for medium heading text. Do not use for body copy; use font.size.body.*. Pair with font.family.heading and font.line-height.heading.",
+            "$description": "Use to set the font size for medium heading text. Do not use for body copy; use font.size.body.*. Pair with font.family.heading and font.line-height.heading. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/font/size/heading/md.",
             "$extensions": {
-              "com.figma.variableId": "VariableID:2136:356",
+              "com.figma.variableId": "VariableID:4185:29",
               "com.figma.scopes": [
                 "FONT_SIZE"
               ],
@@ -537,9 +537,9 @@
               "value": 18,
               "unit": "px"
             },
-            "$description": "Use to set the font size for small heading text. Do not use for body copy; use font.size.body.*. Pair with font.family.heading and font.line-height.heading.",
+            "$description": "Use to set the font size for small heading text. Do not use for body copy; use font.size.body.*. Pair with font.family.heading and font.line-height.heading. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/font/size/heading/sm.",
             "$extensions": {
-              "com.figma.variableId": "VariableID:2136:355",
+              "com.figma.variableId": "VariableID:4185:28",
               "com.figma.scopes": [
                 "FONT_SIZE"
               ],
@@ -557,9 +557,9 @@
               "value": 32,
               "unit": "px"
             },
-            "$description": "Use to set the font size for extra large heading text (e.g., page titles). Do not use for body copy; use font.size.body.*. Pair with font.family.heading, font.line-height.heading, and consider font.weight.heading.bold for a single primary heading.",
+            "$description": "Use to set the font size for extra large heading text (e.g., page titles). Do not use for body copy; use font.size.body.*. Pair with font.family.heading, font.line-height.heading, and consider font.weight.heading.bold for a single primary heading. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/font/size/heading/xl.",
             "$extensions": {
-              "com.figma.variableId": "VariableID:2136:358",
+              "com.figma.variableId": "VariableID:4185:31",
               "com.figma.scopes": [
                 "FONT_SIZE"
               ],
@@ -577,9 +577,9 @@
               "value": 16,
               "unit": "px"
             },
-            "$description": "Use to set the font size for extra small heading text (e.g., subsection titles). Do not use for body copy; use font.size.body.*. Pair with font.family.heading and font.line-height.heading.",
+            "$description": "Use to set the font size for extra small heading text (e.g., subsection titles). Do not use for body copy; use font.size.body.*. Pair with font.family.heading and font.line-height.heading. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/font/size/heading/xs.",
             "$extensions": {
-              "com.figma.variableId": "VariableID:2136:354",
+              "com.figma.variableId": "VariableID:4185:27",
               "com.figma.scopes": [
                 "FONT_SIZE"
               ],
@@ -693,9 +693,9 @@
             "value": 24,
             "unit": "px"
           },
-          "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone.",
+          "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/icon/size/2xl.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2838:3262",
+            "com.figma.variableId": "VariableID:4185:38",
             "com.figma.scopes": [
               "WIDTH_HEIGHT"
             ],
@@ -713,9 +713,9 @@
             "value": 8,
             "unit": "px"
           },
-          "$description": "Use to set extra small icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone.",
+          "$description": "Use to set extra small icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/icon/size/2xs.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2839:32",
+            "com.figma.variableId": "VariableID:4185:32",
             "com.figma.scopes": [
               "WIDTH_HEIGHT"
             ],
@@ -733,9 +733,9 @@
             "value": 32,
             "unit": "px"
           },
-          "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone.",
+          "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/icon/size/3xl.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2838:3267",
+            "com.figma.variableId": "VariableID:4185:39",
             "com.figma.scopes": [
               "WIDTH_HEIGHT"
             ],
@@ -753,9 +753,9 @@
             "value": 40,
             "unit": "px"
           },
-          "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone.",
+          "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/icon/size/4xl.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2838:3268",
+            "com.figma.variableId": "VariableID:4185:40",
             "com.figma.scopes": [
               "WIDTH_HEIGHT"
             ],
@@ -773,9 +773,9 @@
             "value": 48,
             "unit": "px"
           },
-          "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone.",
+          "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/icon/size/5xl.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2838:3263",
+            "com.figma.variableId": "VariableID:4185:41",
             "com.figma.scopes": [
               "WIDTH_HEIGHT"
             ],
@@ -793,9 +793,9 @@
             "value": 64,
             "unit": "px"
           },
-          "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone.",
+          "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/icon/size/6xl.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2838:3266",
+            "com.figma.variableId": "VariableID:4185:42",
             "com.figma.scopes": [
               "WIDTH_HEIGHT"
             ],
@@ -813,9 +813,9 @@
             "value": 80,
             "unit": "px"
           },
-          "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone.",
+          "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/icon/size/7xl.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2838:3265",
+            "com.figma.variableId": "VariableID:4185:43",
             "com.figma.scopes": [
               "WIDTH_HEIGHT"
             ],
@@ -833,9 +833,9 @@
             "value": 96,
             "unit": "px"
           },
-          "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone.",
+          "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/icon/size/8xl.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2838:3264",
+            "com.figma.variableId": "VariableID:4185:44",
             "com.figma.scopes": [
               "WIDTH_HEIGHT"
             ],
@@ -853,9 +853,9 @@
             "value": 128,
             "unit": "px"
           },
-          "$description": "Use to set extra small icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone.",
+          "$description": "Use to set extra small icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/icon/size/9xl.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2838:3191",
+            "com.figma.variableId": "VariableID:4185:45",
             "com.figma.scopes": [
               "WIDTH_HEIGHT"
             ],
@@ -873,9 +873,9 @@
             "value": 18,
             "unit": "px"
           },
-          "$description": "Use to set large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone.",
+          "$description": "Use to set large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/icon/size/lg.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2423:297",
+            "com.figma.variableId": "VariableID:4185:36",
             "com.figma.scopes": [
               "WIDTH_HEIGHT"
             ],
@@ -893,9 +893,9 @@
             "value": 16,
             "unit": "px"
           },
-          "$description": "Use to set medium icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone.",
+          "$description": "Use to set medium icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/icon/size/md.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2423:298",
+            "com.figma.variableId": "VariableID:4185:35",
             "com.figma.scopes": [
               "WIDTH_HEIGHT"
             ],
@@ -913,9 +913,9 @@
             "value": 14,
             "unit": "px"
           },
-          "$description": "Use to set small icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone.",
+          "$description": "Use to set small icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/icon/size/sm.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2423:299",
+            "com.figma.variableId": "VariableID:4185:34",
             "com.figma.scopes": [
               "WIDTH_HEIGHT"
             ],
@@ -933,9 +933,9 @@
             "value": 20,
             "unit": "px"
           },
-          "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone.",
+          "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/icon/size/xl.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2423:353",
+            "com.figma.variableId": "VariableID:4185:37",
             "com.figma.scopes": [
               "WIDTH_HEIGHT"
             ],
@@ -953,9 +953,9 @@
             "value": 12,
             "unit": "px"
           },
-          "$description": "Use to set extra small icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone.",
+          "$description": "Use to set extra small icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/icon/size/xs.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2423:300",
+            "com.figma.variableId": "VariableID:4185:33",
             "com.figma.scopes": [
               "WIDTH_HEIGHT"
             ],
@@ -1004,287 +1004,45 @@
       }
     },
     "space": {
-      "fixed": {
-        "lg": {
-          "$type": "dimension",
-          "$value": {
-            "value": 24,
-            "unit": "px"
-          },
-          "$description": "Use to set large padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token.",
-          "$extensions": {
-            "com.figma.variableId": "VariableID:3258:276",
-            "com.figma.scopes": [
-              "GAP"
-            ],
-            "com.figma.aliasData": {
-              "targetVariableId": "VariableID:78fa542dd9a5750bd36389f9c3543e39f8cfc550/-1:-1",
-              "targetVariableName": "felt/space/50",
-              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
-              "targetVariableSetName": "Primitives"
-            }
-          }
+      "3xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 64,
+          "unit": "px"
         },
-        "md": {
-          "$type": "dimension",
-          "$value": {
-            "value": 16,
-            "unit": "px"
-          },
-          "$description": "Use to set medium padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token.",
-          "$extensions": {
-            "com.figma.variableId": "VariableID:3258:275",
-            "com.figma.scopes": [
-              "GAP"
-            ],
-            "com.figma.aliasData": {
-              "targetVariableId": "VariableID:13bbc207d1018679ccb8d160355600979c4f1c6d/-1:-1",
-              "targetVariableName": "felt/space/40",
-              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
-              "targetVariableSetName": "Primitives"
-            }
-          }
-        },
-        "sm": {
-          "$type": "dimension",
-          "$value": {
-            "value": 8,
-            "unit": "px"
-          },
-          "$description": "Use to set small padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token.",
-          "$extensions": {
-            "com.figma.variableId": "VariableID:3258:274",
-            "com.figma.scopes": [
-              "GAP"
-            ],
-            "com.figma.aliasData": {
-              "targetVariableId": "VariableID:0189d078ea56ca94cb489db027001abfef04160f/-1:-1",
-              "targetVariableName": "felt/space/30",
-              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
-              "targetVariableSetName": "Primitives"
-            }
-          }
-        },
-        "xl": {
-          "$type": "dimension",
-          "$value": {
-            "value": 32,
-            "unit": "px"
-          },
-          "$description": "Use to set extra large padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token.",
-          "$extensions": {
-            "com.figma.variableId": "VariableID:3258:277",
-            "com.figma.scopes": [
-              "GAP"
-            ],
-            "com.figma.aliasData": {
-              "targetVariableId": "VariableID:fb680cdc871d2a69147aa1595f0ef84927c4aebc/-1:-1",
-              "targetVariableName": "felt/space/60",
-              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
-              "targetVariableSetName": "Primitives"
-            }
-          }
-        },
-        "xs": {
-          "$type": "dimension",
-          "$value": {
-            "value": 4,
-            "unit": "px"
-          },
-          "$description": "Use to set extra small padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token.",
-          "$extensions": {
-            "com.figma.variableId": "VariableID:3258:273",
-            "com.figma.scopes": [
-              "GAP"
-            ],
-            "com.figma.aliasData": {
-              "targetVariableId": "VariableID:b2bf68bac412f754cef3ce8d1fa74305597d77b2/-1:-1",
-              "targetVariableName": "felt/space/20",
-              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
-              "targetVariableSetName": "Primitives"
-            }
-          }
-        },
-        "xxl": {
-          "$type": "dimension",
-          "$value": {
-            "value": 48,
-            "unit": "px"
-          },
-          "$description": "Use to set extra large padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token.",
-          "$extensions": {
-            "com.figma.variableId": "VariableID:3258:278",
-            "com.figma.scopes": [
-              "GAP"
-            ],
-            "com.figma.aliasData": {
-              "targetVariableId": "VariableID:127bd4727d3810951d71db375f4ff74d9569d08d/-1:-1",
-              "targetVariableName": "felt/space/70",
-              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
-              "targetVariableSetName": "Primitives"
-            }
-          }
-        },
-        "xxs": {
-          "$type": "dimension",
-          "$value": {
-            "value": 2,
-            "unit": "px"
-          },
-          "$description": "Use to set extra-extra small padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token.",
-          "$extensions": {
-            "com.figma.variableId": "VariableID:3258:272",
-            "com.figma.scopes": [
-              "GAP"
-            ],
-            "com.figma.aliasData": {
-              "targetVariableId": "VariableID:d5ac1db69169dcac8d52f116c77ee85d8b479d9b/-1:-1",
-              "targetVariableName": "felt/space/10",
-              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
-              "targetVariableSetName": "Primitives"
-            }
+        "$description": "Use to set 3xl padding within elements or spacing between large page regions. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Do not use for spacing inside a control or between two actions; use space.interactive.* or space.gap.interactive-to-interactive. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/3xl.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4185:9",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:c148afe8319cc8294e6ca9f29c52f1ae40aac9d5/-1:-1",
+            "targetVariableName": "felt/space/80",
+            "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+            "targetVariableSetName": "Primitives"
           }
         }
       },
-      "fluid": {
-        "lg": {
-          "$type": "dimension",
-          "$value": {
-            "value": 24,
-            "unit": "px"
-          },
-          "$description": "Use to set large padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token.",
-          "$extensions": {
-            "com.figma.variableId": "VariableID:2136:328",
-            "com.figma.scopes": [
-              "GAP"
-            ],
-            "com.figma.aliasData": {
-              "targetVariableId": "VariableID:78fa542dd9a5750bd36389f9c3543e39f8cfc550/-1:-1",
-              "targetVariableName": "felt/space/50",
-              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
-              "targetVariableSetName": "Primitives"
-            }
-          }
+      "4xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 80,
+          "unit": "px"
         },
-        "md": {
-          "$type": "dimension",
-          "$value": {
-            "value": 16,
-            "unit": "px"
-          },
-          "$description": "Use to set medium padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token.",
-          "$extensions": {
-            "com.figma.variableId": "VariableID:2136:327",
-            "com.figma.scopes": [
-              "GAP"
-            ],
-            "com.figma.aliasData": {
-              "targetVariableId": "VariableID:13bbc207d1018679ccb8d160355600979c4f1c6d/-1:-1",
-              "targetVariableName": "felt/space/40",
-              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
-              "targetVariableSetName": "Primitives"
-            }
-          }
-        },
-        "sm": {
-          "$type": "dimension",
-          "$value": {
-            "value": 8,
-            "unit": "px"
-          },
-          "$description": "Use to set small padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token.",
-          "$extensions": {
-            "com.figma.variableId": "VariableID:2136:326",
-            "com.figma.scopes": [
-              "GAP"
-            ],
-            "com.figma.aliasData": {
-              "targetVariableId": "VariableID:0189d078ea56ca94cb489db027001abfef04160f/-1:-1",
-              "targetVariableName": "felt/space/30",
-              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
-              "targetVariableSetName": "Primitives"
-            }
-          }
-        },
-        "xl": {
-          "$type": "dimension",
-          "$value": {
-            "value": 32,
-            "unit": "px"
-          },
-          "$description": "Use to set extra large padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token.",
-          "$extensions": {
-            "com.figma.variableId": "VariableID:2136:329",
-            "com.figma.scopes": [
-              "GAP"
-            ],
-            "com.figma.aliasData": {
-              "targetVariableId": "VariableID:fb680cdc871d2a69147aa1595f0ef84927c4aebc/-1:-1",
-              "targetVariableName": "felt/space/60",
-              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
-              "targetVariableSetName": "Primitives"
-            }
-          }
-        },
-        "xs": {
-          "$type": "dimension",
-          "$value": {
-            "value": 4,
-            "unit": "px"
-          },
-          "$description": "Use to set extra small padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token.",
-          "$extensions": {
-            "com.figma.variableId": "VariableID:2136:325",
-            "com.figma.scopes": [
-              "GAP"
-            ],
-            "com.figma.aliasData": {
-              "targetVariableId": "VariableID:b2bf68bac412f754cef3ce8d1fa74305597d77b2/-1:-1",
-              "targetVariableName": "felt/space/20",
-              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
-              "targetVariableSetName": "Primitives"
-            }
-          }
-        },
-        "xxl": {
-          "$type": "dimension",
-          "$value": {
-            "value": 48,
-            "unit": "px"
-          },
-          "$description": "Use to set extra large padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token.",
-          "$extensions": {
-            "com.figma.variableId": "VariableID:3258:279",
-            "com.figma.scopes": [
-              "GAP"
-            ],
-            "com.figma.aliasData": {
-              "targetVariableId": "VariableID:127bd4727d3810951d71db375f4ff74d9569d08d/-1:-1",
-              "targetVariableName": "felt/space/70",
-              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
-              "targetVariableSetName": "Primitives"
-            }
-          }
-        },
-        "xxs": {
-          "$type": "dimension",
-          "$value": {
-            "value": 3,
-            "unit": "px"
-          },
-          "$description": "Use to set extra-extra small padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token.",
-          "$extensions": {
-            "com.figma.variableId": "VariableID:2136:324",
-            "com.figma.scopes": [
-              "GAP"
-            ],
-            "com.figma.aliasData": {
-              "targetVariableId": "VariableID:1c1a3662ac2a603c86be7ca21bc22bffcfcbf053/-1:-1",
-              "targetVariableName": "felt/space/15",
-              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
-              "targetVariableSetName": "Primitives"
-            }
+        "$description": "Use to set 4xl padding within elements or spacing between the largest page regions. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Do not use for spacing inside a control or between two actions; use space.interactive.* or space.gap.interactive-to-interactive. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/4xl.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4185:10",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:5c890b2408d3e8fe90e7fb24345d1233dda7b75b/-1:-1",
+            "targetVariableName": "felt/space/90",
+            "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+            "targetVariableSetName": "Primitives"
           }
         }
       },
@@ -1331,23 +1089,149 @@
         }
       },
       "gap": {
-        "interactive-to-interactive": {
+        "control-to-control": {
           "$type": "dimension",
           "$value": {
-            "value": 16,
+            "value": 4,
             "unit": "px"
           },
-          "$description": "Use to set the gap between two interactive elements, such as buttons in an action group. Do not use for padding inside a single control; use space.interactive.* instead.",
+          "$description": "Use to set the gap between adjacent controls, such as fields in an input group or items in a filter group. Do not use for the gap between two actions such as buttons; use space.gap.interactive-to-interactive. Do not use for padding inside a single control; use space.interactive.horizontal.control. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/gap/control-to-control.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2136:331",
+            "com.figma.variableId": "VariableID:4185:13",
             "com.figma.scopes": [
               "GAP"
             ],
             "com.figma.aliasData": {
-              "targetVariableId": "VariableID:13bbc207d1018679ccb8d160355600979c4f1c6d/-1:-1",
-              "targetVariableName": "felt/space/40",
+              "targetVariableId": "VariableID:b2bf68bac412f754cef3ce8d1fa74305597d77b2/-1:-1",
+              "targetVariableName": "felt/space/20",
               "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
               "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "group": {
+          "horizontal": {
+            "$type": "dimension",
+            "$value": {
+              "value": 16,
+              "unit": "px"
+            },
+            "$description": "Use to set the horizontal gap between items in a group placed side by side, such as a field label and its control. Do not use for the gap between separate groups; use space.gap.group-to-group.horizontal. Do not use for vertical stacking; use space.gap.group.vertical. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/gap/group/horizontal.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4185:16",
+              "com.figma.scopes": [
+                "GAP"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:13bbc207d1018679ccb8d160355600979c4f1c6d/-1:-1",
+                "targetVariableName": "felt/space/40",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "vertical": {
+            "$type": "dimension",
+            "$value": {
+              "value": 8,
+              "unit": "px"
+            },
+            "$description": "Use to set the vertical gap between items stacked in a group, such as a field label, a control, and helper text. Do not use for the gap between separate groups; use space.gap.group-to-group.vertical. Do not use for inline spacing between text and an icon; use space.gap.text-to-element. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/gap/group/vertical.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4185:15",
+              "com.figma.scopes": [
+                "GAP"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:0189d078ea56ca94cb489db027001abfef04160f/-1:-1",
+                "targetVariableName": "felt/space/30",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          }
+        },
+        "group-to-group": {
+          "horizontal": {
+            "$type": "dimension",
+            "$value": {
+              "value": 48,
+              "unit": "px"
+            },
+            "$description": "Use to set the horizontal gap between groups of elements placed side by side, such as adjacent action groups or form groups. Do not use for the gap between items inside one group; use space.gap.group.horizontal. Do not use for the gap between two individual actions; use space.gap.interactive-to-interactive. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/gap/group-to-group/horizontal.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4185:18",
+              "com.figma.scopes": [
+                "GAP"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:127bd4727d3810951d71db375f4ff74d9569d08d/-1:-1",
+                "targetVariableName": "felt/space/70",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "vertical": {
+            "$type": "dimension",
+            "$value": {
+              "value": 24,
+              "unit": "px"
+            },
+            "$description": "Use to set the vertical gap between stacked groups of elements, such as consecutive form groups. Do not use for the gap between items inside one group; use space.gap.group.vertical. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/gap/group-to-group/vertical.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4185:17",
+              "com.figma.scopes": [
+                "GAP"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:78fa542dd9a5750bd36389f9c3543e39f8cfc550/-1:-1",
+                "targetVariableName": "felt/space/50",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          }
+        },
+        "interactive-to-interactive": {
+          "subtle": {
+            "$type": "dimension",
+            "$value": {
+              "value": 4,
+              "unit": "px"
+            },
+            "$description": "Use to set the gap between subtle interactive elements, such as plain icon buttons, navigation items, or tabs in a group. Do not use for the gap between standard actions such as buttons; use space.gap.interactive-to-interactive. Do not use for padding inside one subtle item; use space.interactive.horizontal.subtle. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/gap/interactive-to-interactive/subtle.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4185:14",
+              "com.figma.scopes": [
+                "GAP"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:b2bf68bac412f754cef3ce8d1fa74305597d77b2/-1:-1",
+                "targetVariableName": "felt/space/20",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "$root": {
+            "$type": "dimension",
+            "$value": {
+              "value": 16,
+              "unit": "px"
+            },
+            "$description": "Use to set the gap between two interactive elements, such as buttons in an action group. Do not use for padding inside a single control; use space.interactive.* instead. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/gap/interactive-to-interactive.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4185:12",
+              "com.figma.scopes": [
+                "GAP"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:13bbc207d1018679ccb8d160355600979c4f1c6d/-1:-1",
+                "targetVariableName": "felt/space/40",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
             }
           }
         },
@@ -1357,9 +1241,9 @@
             "value": 6,
             "unit": "px"
           },
-          "$description": "Use to set the inline (horizontal) gap between text and adjacent elements such as avatars, icons, and badges. Do not use for vertical (block) spacing. Do not use as generic padding between unrelated layout regions; use space.xxs through space.xl if no purpose-specific gap token applies (space.gap.*, space.interactive.*).",
+          "$description": "Use to set the inline (horizontal) gap between text and adjacent elements such as avatars, icons, and badges. Do not use for vertical (block) spacing. Do not use as generic padding between unrelated layout regions; use space.xxs through space.xl if no purpose-specific gap token applies (space.gap.*, space.interactive.*). Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/gap/text-to-element.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2136:330",
+            "com.figma.variableId": "VariableID:4185:11",
             "com.figma.scopes": [
               "GAP"
             ],
@@ -1376,10 +1260,10 @@
         "horizontal": {
           "action": {
             "$type": "dimension",
-            "$value": "{felt.space.fluid.lg}",
-            "$description": "Use to set the horizontal (inline) padding for interactive action elements such as buttons and CTAs. Do not use for form controls; use space.interactive.horizontal.control. Do not use for subtle items such as tabs; use space.interactive.horizontal.subtle.",
+            "$value": "{felt.space.lg}",
+            "$description": "Use to set the horizontal (inline) padding for interactive action elements such as buttons and CTAs. Do not use for form controls; use space.interactive.horizontal.control. Do not use for subtle items such as tabs; use space.interactive.horizontal.subtle. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/interactive/horizontal/action.",
             "$extensions": {
-              "com.figma.variableId": "VariableID:2136:333",
+              "com.figma.variableId": "VariableID:4185:54",
               "com.figma.scopes": [
                 "GAP"
               ]
@@ -1387,10 +1271,10 @@
           },
           "control": {
             "$type": "dimension",
-            "$value": "{felt.space.fluid.md}",
-            "$description": "Use to set the horizontal (inline) padding for interactive control elements such as input fields and select menu toggles. Typically paired with color.fill.interactive.control.*. Do not use for buttons or CTAs; use space.interactive.horizontal.action.",
+            "$value": "{felt.space.md}",
+            "$description": "Use to set the horizontal (inline) padding for interactive control elements such as input fields and select menu toggles. Typically paired with color.fill.interactive.control.*. Do not use for buttons or CTAs; use space.interactive.horizontal.action. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/interactive/horizontal/control.",
             "$extensions": {
-              "com.figma.variableId": "VariableID:2136:334",
+              "com.figma.variableId": "VariableID:4185:55",
               "com.figma.scopes": [
                 "GAP"
               ]
@@ -1398,10 +1282,10 @@
           },
           "subtle": {
             "$type": "dimension",
-            "$value": "{felt.space.fluid.sm}",
-            "$description": "Use to set the horizontal (inline) padding for subtle interactive elements such as plain icon buttons, navigation items, tabs, and jump links. Typically paired with color.fill.interactive.subtle.*. Do not use for primary buttons; use space.interactive.horizontal.action.",
+            "$value": "{felt.space.sm}",
+            "$description": "Use to set the horizontal (inline) padding for subtle interactive elements such as plain icon buttons, navigation items, tabs, and jump links. Typically paired with color.fill.interactive.subtle.*. Do not use for primary buttons; use space.interactive.horizontal.action. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/interactive/horizontal/subtle.",
             "$extensions": {
-              "com.figma.variableId": "VariableID:2136:335",
+              "com.figma.variableId": "VariableID:4185:56",
               "com.figma.scopes": [
                 "GAP"
               ]
@@ -1410,13 +1294,160 @@
         },
         "vertical": {
           "$type": "dimension",
-          "$value": "{felt.space.fluid.sm}",
-          "$description": "Use to set the vertical (block) padding for all interactive elements, including both controls and actions, so their heights stay consistent. Do not use for horizontal padding; use space.interactive.horizontal.* instead.",
+          "$value": "{felt.space.sm}",
+          "$description": "Use to set the vertical (block) padding for all interactive elements, including both controls and actions, so their heights stay consistent. Do not use for horizontal padding; use space.interactive.horizontal.* instead. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/interactive/vertical.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2136:332",
+            "com.figma.variableId": "VariableID:4185:57",
             "com.figma.scopes": [
               "GAP"
             ]
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$description": "Use to set large padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/lg.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4185:6",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:78fa542dd9a5750bd36389f9c3543e39f8cfc550/-1:-1",
+            "targetVariableName": "felt/space/50",
+            "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$description": "Use to set medium padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/md.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4185:5",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:13bbc207d1018679ccb8d160355600979c4f1c6d/-1:-1",
+            "targetVariableName": "felt/space/40",
+            "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 8,
+          "unit": "px"
+        },
+        "$description": "Use to set small padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/sm.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4185:4",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:0189d078ea56ca94cb489db027001abfef04160f/-1:-1",
+            "targetVariableName": "felt/space/30",
+            "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$description": "Use to set extra large padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/xl.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4185:7",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:fb680cdc871d2a69147aa1595f0ef84927c4aebc/-1:-1",
+            "targetVariableName": "felt/space/60",
+            "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "xs": {
+        "$type": "dimension",
+        "$value": {
+          "value": 4,
+          "unit": "px"
+        },
+        "$description": "Use to set extra small padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/xs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4185:3",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:b2bf68bac412f754cef3ce8d1fa74305597d77b2/-1:-1",
+            "targetVariableName": "felt/space/20",
+            "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "xxl": {
+        "$type": "dimension",
+        "$value": {
+          "value": 48,
+          "unit": "px"
+        },
+        "$description": "Use to set extra large padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/xxl.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4185:8",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:127bd4727d3810951d71db375f4ff74d9569d08d/-1:-1",
+            "targetVariableName": "felt/space/70",
+            "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "xxs": {
+        "$type": "dimension",
+        "$value": {
+          "value": 3,
+          "unit": "px"
+        },
+        "$description": "Use to set extra-extra small padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/space/xxs.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4185:2",
+          "com.figma.scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:1c1a3662ac2a603c86be7ca21bc22bffcfcbf053/-1:-1",
+            "targetVariableName": "felt/space/15",
+            "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+            "targetVariableSetName": "Primitives"
           }
         }
       }
@@ -1434,10 +1465,10 @@
         },
         "offset": {
           "$type": "dimension",
-          "$value": "{felt.space.fluid.xs}",
-          "$description": "Use to set the offset distance for link text decorations so the underline does not collide with glyphs. Pair with text-decoration.link.line and text-decoration.link.style.",
+          "$value": "{felt.space.xs}",
+          "$description": "Use to set the offset distance for link text decorations so the underline does not collide with glyphs. Pair with text-decoration.link.line and text-decoration.link.style. Does not change with density. Use this when the element must keep the default size, such as a tooltip. When the size should follow density, use felt/density/text-decoration/link/offset.",
           "$extensions": {
-            "com.figma.variableId": "VariableID:2292:296",
+            "com.figma.variableId": "VariableID:4185:58",
             "com.figma.scopes": [
               "GAP"
             ]

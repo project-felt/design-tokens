@@ -1,0 +1,998 @@
+{
+  "felt": {
+    "density": {
+      "border": {
+        "radius": {
+          "interactive": {
+            "form-element": {
+              "$type": "dimension",
+              "$value": {
+                "value": 4,
+                "unit": "px"
+              },
+              "$description": "Use to set the border radius of a form elements such as text input or custom select dropdown toggles. Do not use for buttons or CTAs; use border.radius.action. Default matches the Semantic units felt/border/radius/interactive/form-element and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:28",
+                "com.figma.scopes": [
+                  "CORNER_RADIUS"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:eb676e0fb3b81ca43d1bd66c1dca4c8434872be2/-1:-1",
+                  "targetVariableName": "felt/border/radius/10",
+                  "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                  "targetVariableSetName": "Primitives"
+                }
+              }
+            }
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": {
+              "value": 16,
+              "unit": "px"
+            },
+            "$description": "Use to set a large corner radius (e.g., modals and page containers). Always check for a more specific radius token (border.radius.action, border.radius.control, border.radius.pill) before applying this generic radius. Do not use for buttons; use border.radius.action. Default matches the Semantic units felt/border/radius/lg and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:27",
+              "com.figma.scopes": [
+                "CORNER_RADIUS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:d4345e030644aa929a6baf6c05bbd2385de7e1ac/-1:-1",
+                "targetVariableName": "felt/border/radius/30",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": {
+              "value": 8,
+              "unit": "px"
+            },
+            "$description": "Use to set a moderately rounded corner radius (e.g., cards and tiles). Always check for a more specific radius token (border.radius.action, border.radius.control) before applying this generic radius. Default matches the Semantic units felt/border/radius/md and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:26",
+              "com.figma.scopes": [
+                "CORNER_RADIUS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:404c66933aaf00899ebea250d64662095233561d/-1:-1",
+                "targetVariableName": "felt/border/radius/20",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "sm": {
+            "$type": "dimension",
+            "$value": {
+              "value": 4,
+              "unit": "px"
+            },
+            "$description": "Use to set a slightly rounded corner radius (e.g., menu items). Always check for a more specific radius token (border.radius.action, border.radius.control) before applying this generic radius. Default matches the Semantic units felt/border/radius/sm and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:25",
+              "com.figma.scopes": [
+                "CORNER_RADIUS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:eb676e0fb3b81ca43d1bd66c1dca4c8434872be2/-1:-1",
+                "targetVariableName": "felt/border/radius/10",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "xs": {
+            "$type": "dimension",
+            "$value": {
+              "value": 1,
+              "unit": "px"
+            },
+            "$description": "Use to set a very slightly rounded corner radius (e.g., code snippets). Always check for a more specific radius token (border.radius.action, border.radius.control) before applying this generic radius. Default matches the Semantic units felt/border/radius/xs and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:24",
+              "com.figma.scopes": [
+                "CORNER_RADIUS"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:19ea50636fa764a08858e2fd42ea6e2383d608f5/-1:-1",
+                "targetVariableName": "felt/border/radius/5",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          }
+        }
+      },
+      "font": {
+        "size": {
+          "body": {
+            "lg": {
+              "$type": "dimension",
+              "$value": {
+                "value": 16,
+                "unit": "px"
+              },
+              "$description": "Use to set the font size for large body text (e.g., lead paragraphs). Do not use for headings; use font.size.heading.*. Prefer font.size.body.md for standard body copy. Default matches the Semantic units felt/font/size/body/lg and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:31",
+                "com.figma.scopes": [
+                  "FONT_SIZE"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:e821d2f8c4ce0e9e7e3fec61bdf8c63aabc05b3d/-1:-1",
+                  "targetVariableName": "felt/glyph/size/30",
+                  "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                  "targetVariableSetName": "Primitives"
+                }
+              }
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": {
+                "value": 14,
+                "unit": "px"
+              },
+              "$description": "Use to set the font size for medium (default) body text. Do not use for headings; use font.size.heading.*. Use font.size.body.sm or font.size.body.lg when you need smaller or larger body copy. Default matches the Semantic units felt/font/size/body/md and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:30",
+                "com.figma.scopes": [
+                  "FONT_SIZE"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:be53093969263a2e6ba2ff098c7f9d802980606a/-1:-1",
+                  "targetVariableName": "felt/glyph/size/20",
+                  "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                  "targetVariableSetName": "Primitives"
+                }
+              }
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": {
+                "value": 12,
+                "unit": "px"
+              },
+              "$description": "Use to set the font size for small body text (e.g., helper text, compact metadata). Do not use for headings; use font.size.heading.*. Prefer font.size.body.md for standard body copy. Default matches the Semantic units felt/font/size/body/sm and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:29",
+                "com.figma.scopes": [
+                  "FONT_SIZE"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:bf8f1e4995d703d74ea56bc0de52c5b3bd44eb5a/-1:-1",
+                  "targetVariableName": "felt/glyph/size/10",
+                  "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                  "targetVariableSetName": "Primitives"
+                }
+              }
+            }
+          },
+          "heading": {
+            "lg": {
+              "$type": "dimension",
+              "$value": {
+                "value": 20,
+                "unit": "px"
+              },
+              "$description": "Use to set the font size for large heading text. Do not use for body copy; use font.size.body.*. Pair with font.family.heading and font.line-height.heading. Default matches the Semantic units felt/font/size/heading/lg and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:35",
+                "com.figma.scopes": [
+                  "FONT_SIZE"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:1dcf96136eea9943a1cf3b8edc49bafe025e1a37/-1:-1",
+                  "targetVariableName": "felt/glyph/size/50",
+                  "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                  "targetVariableSetName": "Primitives"
+                }
+              }
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": {
+                "value": 18,
+                "unit": "px"
+              },
+              "$description": "Use to set the font size for medium heading text. Do not use for body copy; use font.size.body.*. Pair with font.family.heading and font.line-height.heading. Default matches the Semantic units felt/font/size/heading/md and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:34",
+                "com.figma.scopes": [
+                  "FONT_SIZE"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:e1160befb4eaf4d252509db571b546c82d565489/-1:-1",
+                  "targetVariableName": "felt/glyph/size/40",
+                  "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                  "targetVariableSetName": "Primitives"
+                }
+              }
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": {
+                "value": 16,
+                "unit": "px"
+              },
+              "$description": "Use to set the font size for small heading text. Do not use for body copy; use font.size.body.*. Pair with font.family.heading and font.line-height.heading. Default matches the Semantic units felt/font/size/heading/sm and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:33",
+                "com.figma.scopes": [
+                  "FONT_SIZE"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:e821d2f8c4ce0e9e7e3fec61bdf8c63aabc05b3d/-1:-1",
+                  "targetVariableName": "felt/glyph/size/30",
+                  "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                  "targetVariableSetName": "Primitives"
+                }
+              }
+            },
+            "xl": {
+              "$type": "dimension",
+              "$value": {
+                "value": 24,
+                "unit": "px"
+              },
+              "$description": "Use to set the font size for extra large heading text (e.g., page titles). Do not use for body copy; use font.size.body.*. Pair with font.family.heading, font.line-height.heading, and consider font.weight.heading.bold for a single primary heading. Default matches the Semantic units felt/font/size/heading/xl and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:36",
+                "com.figma.scopes": [
+                  "FONT_SIZE"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:cc5638325487796cac6f2362adcb7123840558e6/-1:-1",
+                  "targetVariableName": "felt/glyph/size/60",
+                  "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                  "targetVariableSetName": "Primitives"
+                }
+              }
+            },
+            "xs": {
+              "$type": "dimension",
+              "$value": {
+                "value": 14,
+                "unit": "px"
+              },
+              "$description": "Use to set the font size for extra small heading text (e.g., subsection titles). Do not use for body copy; use font.size.body.*. Pair with font.family.heading and font.line-height.heading. Default matches the Semantic units felt/font/size/heading/xs and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:32",
+                "com.figma.scopes": [
+                  "FONT_SIZE"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:be53093969263a2e6ba2ff098c7f9d802980606a/-1:-1",
+                  "targetVariableName": "felt/glyph/size/20",
+                  "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                  "targetVariableSetName": "Primitives"
+                }
+              }
+            }
+          }
+        }
+      },
+      "icon": {
+        "size": {
+          "2xl": {
+            "$type": "dimension",
+            "$value": {
+              "value": 20,
+              "unit": "px"
+            },
+            "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Default matches the Semantic units felt/icon/size/2xl and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:43",
+              "com.figma.scopes": [
+                "WIDTH_HEIGHT"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1dcf96136eea9943a1cf3b8edc49bafe025e1a37/-1:-1",
+                "targetVariableName": "felt/glyph/size/50",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "2xs": {
+            "$type": "dimension",
+            "$value": {
+              "value": 8,
+              "unit": "px"
+            },
+            "$description": "Use to set extra small icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Default matches the Semantic units felt/icon/size/2xs and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:37",
+              "com.figma.scopes": [
+                "WIDTH_HEIGHT"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:6c13446ad8203881bad26eb689c598609cdfa94a/-1:-1",
+                "targetVariableName": "felt/glyph/size/5",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "3xl": {
+            "$type": "dimension",
+            "$value": {
+              "value": 24,
+              "unit": "px"
+            },
+            "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Default matches the Semantic units felt/icon/size/3xl and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:44",
+              "com.figma.scopes": [
+                "WIDTH_HEIGHT"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:cc5638325487796cac6f2362adcb7123840558e6/-1:-1",
+                "targetVariableName": "felt/glyph/size/60",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "4xl": {
+            "$type": "dimension",
+            "$value": {
+              "value": 32,
+              "unit": "px"
+            },
+            "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Default matches the Semantic units felt/icon/size/4xl and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:45",
+              "com.figma.scopes": [
+                "WIDTH_HEIGHT"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:7a7d9359352668c0f9363fbf49893662f57f15ea/-1:-1",
+                "targetVariableName": "felt/glyph/size/70",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "5xl": {
+            "$type": "dimension",
+            "$value": {
+              "value": 40,
+              "unit": "px"
+            },
+            "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Default matches the Semantic units felt/icon/size/5xl and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:46",
+              "com.figma.scopes": [
+                "WIDTH_HEIGHT"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:48322bb52ae576cc7da579fe8e9066d3fbe20eab/-1:-1",
+                "targetVariableName": "felt/glyph/size/80",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "6xl": {
+            "$type": "dimension",
+            "$value": {
+              "value": 48,
+              "unit": "px"
+            },
+            "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Default matches the Semantic units felt/icon/size/6xl and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:47",
+              "com.figma.scopes": [
+                "WIDTH_HEIGHT"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:506159b79815828f83a4e99288201d1defdc8af1/-1:-1",
+                "targetVariableName": "felt/glyph/size/90",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "7xl": {
+            "$type": "dimension",
+            "$value": {
+              "value": 64,
+              "unit": "px"
+            },
+            "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Default matches the Semantic units felt/icon/size/7xl and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:48",
+              "com.figma.scopes": [
+                "WIDTH_HEIGHT"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:70b99ed47057acd53422372d82561a67487b5ea3/-1:-1",
+                "targetVariableName": "felt/glyph/size/100",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "8xl": {
+            "$type": "dimension",
+            "$value": {
+              "value": 80,
+              "unit": "px"
+            },
+            "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Default matches the Semantic units felt/icon/size/8xl and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:49",
+              "com.figma.scopes": [
+                "WIDTH_HEIGHT"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:be28d68cc695e211b96830b63546d9ef6e60eb42/-1:-1",
+                "targetVariableName": "felt/glyph/size/110",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "9xl": {
+            "$type": "dimension",
+            "$value": {
+              "value": 96,
+              "unit": "px"
+            },
+            "$description": "Use to set extra small icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Default matches the Semantic units felt/icon/size/9xl and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:50",
+              "com.figma.scopes": [
+                "WIDTH_HEIGHT"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:75da9acf9ff44de1e3aff90a3fa5e6b158d75884/-1:-1",
+                "targetVariableName": "felt/glyph/size/120",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": {
+              "value": 16,
+              "unit": "px"
+            },
+            "$description": "Use to set large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Default matches the Semantic units felt/icon/size/lg and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:41",
+              "com.figma.scopes": [
+                "WIDTH_HEIGHT"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:e821d2f8c4ce0e9e7e3fec61bdf8c63aabc05b3d/-1:-1",
+                "targetVariableName": "felt/glyph/size/30",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": {
+              "value": 14,
+              "unit": "px"
+            },
+            "$description": "Use to set medium icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Default matches the Semantic units felt/icon/size/md and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:40",
+              "com.figma.scopes": [
+                "WIDTH_HEIGHT"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:be53093969263a2e6ba2ff098c7f9d802980606a/-1:-1",
+                "targetVariableName": "felt/glyph/size/20",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "sm": {
+            "$type": "dimension",
+            "$value": {
+              "value": 12,
+              "unit": "px"
+            },
+            "$description": "Use to set small icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Default matches the Semantic units felt/icon/size/sm and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:39",
+              "com.figma.scopes": [
+                "WIDTH_HEIGHT"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:bf8f1e4995d703d74ea56bc0de52c5b3bd44eb5a/-1:-1",
+                "targetVariableName": "felt/glyph/size/10",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "xl": {
+            "$type": "dimension",
+            "$value": {
+              "value": 18,
+              "unit": "px"
+            },
+            "$description": "Use to set extra large icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Default matches the Semantic units felt/icon/size/xl and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:42",
+              "com.figma.scopes": [
+                "WIDTH_HEIGHT"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:e1160befb4eaf4d252509db571b546c82d565489/-1:-1",
+                "targetVariableName": "felt/glyph/size/40",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "xs": {
+            "$type": "dimension",
+            "$value": {
+              "value": 8,
+              "unit": "px"
+            },
+            "$description": "Use to set extra small icon size. Icons should typically inherit the font size of their parent element. Use this token only when the icon must differ from that font size, or when the icon is standalone. Default matches the Semantic units felt/icon/size/xs and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:38",
+              "com.figma.scopes": [
+                "WIDTH_HEIGHT"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:6c13446ad8203881bad26eb689c598609cdfa94a/-1:-1",
+                "targetVariableName": "felt/glyph/size/5",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          }
+        }
+      },
+      "space": {
+        "3xl": {
+          "$type": "dimension",
+          "$value": {
+            "value": 48,
+            "unit": "px"
+          },
+          "$description": "Use to set 3xl padding within elements or spacing between large page regions. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Do not use for spacing inside a control or between two actions; use space.interactive.* or space.gap.interactive-to-interactive. Default matches the Semantic units felt/space/3xl and does not change on its own. Compact and Spacious follow the density mode.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4179:9",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:127bd4727d3810951d71db375f4ff74d9569d08d/-1:-1",
+              "targetVariableName": "felt/space/70",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "4xl": {
+          "$type": "dimension",
+          "$value": {
+            "value": 64,
+            "unit": "px"
+          },
+          "$description": "Use to set 4xl padding within elements or spacing between the largest page regions. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Do not use for spacing inside a control or between two actions; use space.interactive.* or space.gap.interactive-to-interactive. Default matches the Semantic units felt/space/4xl and does not change on its own. Compact and Spacious follow the density mode.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4179:10",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:c148afe8319cc8294e6ca9f29c52f1ae40aac9d5/-1:-1",
+              "targetVariableName": "felt/space/80",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "gap": {
+          "control-to-control": {
+            "$type": "dimension",
+            "$value": {
+              "value": 2,
+              "unit": "px"
+            },
+            "$description": "Use to set the gap between adjacent controls, such as fields in an input group or items in a filter group. Do not use for the gap between two actions such as buttons; use space.gap.interactive-to-interactive. Do not use for padding inside a single control; use space.interactive.horizontal.control. Default matches the Semantic units felt/space/gap/control-to-control and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:13",
+              "com.figma.scopes": [
+                "GAP"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:d5ac1db69169dcac8d52f116c77ee85d8b479d9b/-1:-1",
+                "targetVariableName": "felt/space/10",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "group": {
+            "horizontal": {
+              "$type": "dimension",
+              "$value": {
+                "value": 12,
+                "unit": "px"
+              },
+              "$description": "Use to set the horizontal gap between items in a group placed side by side, such as a field label and its control. Do not use for the gap between separate groups; use space.gap.group-to-group.horizontal. Do not use for vertical stacking; use space.gap.group.vertical. Default matches the Semantic units felt/space/gap/group/horizontal and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:16",
+                "com.figma.scopes": [
+                  "GAP"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:0c5bf8321b953510d6c9a4ab79554123d2a95bde/-1:-1",
+                  "targetVariableName": "felt/space/35",
+                  "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                  "targetVariableSetName": "Primitives"
+                }
+              }
+            },
+            "vertical": {
+              "$type": "dimension",
+              "$value": {
+                "value": 6,
+                "unit": "px"
+              },
+              "$description": "Use to set the vertical gap between items stacked in a group, such as a field label, a control, and helper text. Do not use for the gap between separate groups; use space.gap.group-to-group.vertical. Do not use for inline spacing between text and an icon; use space.gap.text-to-element. Default matches the Semantic units felt/space/gap/group/vertical and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:15",
+                "com.figma.scopes": [
+                  "GAP"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:3f4765e98ac819b5531ccf5a98a702ab1172f63f/-1:-1",
+                  "targetVariableName": "felt/space/25",
+                  "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                  "targetVariableSetName": "Primitives"
+                }
+              }
+            }
+          },
+          "group-to-group": {
+            "horizontal": {
+              "$type": "dimension",
+              "$value": {
+                "value": 32,
+                "unit": "px"
+              },
+              "$description": "Use to set the horizontal gap between groups of elements placed side by side, such as adjacent action groups or form groups. Do not use for the gap between items inside one group; use space.gap.group.horizontal. Do not use for the gap between two individual actions; use space.gap.interactive-to-interactive. Default matches the Semantic units felt/space/gap/group-to-group/horizontal and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:18",
+                "com.figma.scopes": [
+                  "GAP"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:fb680cdc871d2a69147aa1595f0ef84927c4aebc/-1:-1",
+                  "targetVariableName": "felt/space/60",
+                  "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                  "targetVariableSetName": "Primitives"
+                }
+              }
+            },
+            "vertical": {
+              "$type": "dimension",
+              "$value": {
+                "value": 16,
+                "unit": "px"
+              },
+              "$description": "Use to set the vertical gap between stacked groups of elements, such as consecutive form groups. Do not use for the gap between items inside one group; use space.gap.group.vertical. Default matches the Semantic units felt/space/gap/group-to-group/vertical and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:17",
+                "com.figma.scopes": [
+                  "GAP"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:13bbc207d1018679ccb8d160355600979c4f1c6d/-1:-1",
+                  "targetVariableName": "felt/space/40",
+                  "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                  "targetVariableSetName": "Primitives"
+                }
+              }
+            }
+          },
+          "interactive-to-interactive": {
+            "subtle": {
+              "$type": "dimension",
+              "$value": {
+                "value": 2,
+                "unit": "px"
+              },
+              "$description": "Use to set the gap between subtle interactive elements, such as plain icon buttons, navigation items, or tabs in a group. Do not use for the gap between standard actions such as buttons; use space.gap.interactive-to-interactive. Do not use for padding inside one subtle item; use space.interactive.horizontal.subtle. Default matches the Semantic units felt/space/gap/interactive-to-interactive/subtle and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:14",
+                "com.figma.scopes": [
+                  "GAP"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:d5ac1db69169dcac8d52f116c77ee85d8b479d9b/-1:-1",
+                  "targetVariableName": "felt/space/10",
+                  "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                  "targetVariableSetName": "Primitives"
+                }
+              }
+            },
+            "$root": {
+              "$type": "dimension",
+              "$value": {
+                "value": 12,
+                "unit": "px"
+              },
+              "$description": "Use to set the gap between two interactive elements, such as buttons in an action group. Do not use for padding inside a single control; use space.interactive.* instead. Default matches the Semantic units felt/space/gap/interactive-to-interactive and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:12",
+                "com.figma.scopes": [
+                  "GAP"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:0c5bf8321b953510d6c9a4ab79554123d2a95bde/-1:-1",
+                  "targetVariableName": "felt/space/35",
+                  "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                  "targetVariableSetName": "Primitives"
+                }
+              }
+            }
+          },
+          "text-to-element": {
+            "$type": "dimension",
+            "$value": {
+              "value": 4,
+              "unit": "px"
+            },
+            "$description": "Use to set the inline (horizontal) gap between text and adjacent elements such as avatars, icons, and badges. Do not use for vertical (block) spacing. Do not use as generic padding between unrelated layout regions; use space.xxs through space.xl if no purpose-specific gap token applies (space.gap.*, space.interactive.*). Default matches the Semantic units felt/space/gap/text-to-element and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:11",
+              "com.figma.scopes": [
+                "GAP"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:b2bf68bac412f754cef3ce8d1fa74305597d77b2/-1:-1",
+                "targetVariableName": "felt/space/20",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          }
+        },
+        "interactive": {
+          "horizontal": {
+            "action": {
+              "$type": "dimension",
+              "$value": "{felt.density.space.lg}",
+              "$description": "Use to set the horizontal (inline) padding for interactive action elements such as buttons and CTAs. Do not use for form controls; use space.interactive.horizontal.control. Do not use for subtle items such as tabs; use space.interactive.horizontal.subtle. Default matches the Semantic units felt/space/interactive/horizontal/action and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:19",
+                "com.figma.scopes": [
+                  "GAP"
+                ]
+              }
+            },
+            "control": {
+              "$type": "dimension",
+              "$value": "{felt.density.space.md}",
+              "$description": "Use to set the horizontal (inline) padding for interactive control elements such as input fields and select menu toggles. Typically paired with color.fill.interactive.control.*. Do not use for buttons or CTAs; use space.interactive.horizontal.action. Default matches the Semantic units felt/space/interactive/horizontal/control and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:20",
+                "com.figma.scopes": [
+                  "GAP"
+                ]
+              }
+            },
+            "subtle": {
+              "$type": "dimension",
+              "$value": "{felt.density.space.sm}",
+              "$description": "Use to set the horizontal (inline) padding for subtle interactive elements such as plain icon buttons, navigation items, tabs, and jump links. Typically paired with color.fill.interactive.subtle.*. Do not use for primary buttons; use space.interactive.horizontal.action. Default matches the Semantic units felt/space/interactive/horizontal/subtle and does not change on its own. Compact and Spacious follow the density mode.",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:4179:21",
+                "com.figma.scopes": [
+                  "GAP"
+                ]
+              }
+            }
+          },
+          "vertical": {
+            "$type": "dimension",
+            "$value": "{felt.density.space.sm}",
+            "$description": "Use to set the vertical (block) padding for all interactive elements, including both controls and actions, so their heights stay consistent. Do not use for horizontal padding; use space.interactive.horizontal.* instead. Default matches the Semantic units felt/space/interactive/vertical and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:22",
+              "com.figma.scopes": [
+                "GAP"
+              ]
+            }
+          }
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          },
+          "$description": "Use to set large padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Default matches the Semantic units felt/space/lg and does not change on its own. Compact and Spacious follow the density mode.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4179:6",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:13bbc207d1018679ccb8d160355600979c4f1c6d/-1:-1",
+              "targetVariableName": "felt/space/40",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": {
+            "value": 12,
+            "unit": "px"
+          },
+          "$description": "Use to set medium padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Default matches the Semantic units felt/space/md and does not change on its own. Compact and Spacious follow the density mode.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4179:5",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:0c5bf8321b953510d6c9a4ab79554123d2a95bde/-1:-1",
+              "targetVariableName": "felt/space/35",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": {
+            "value": 6,
+            "unit": "px"
+          },
+          "$description": "Use to set small padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Default matches the Semantic units felt/space/sm and does not change on its own. Compact and Spacious follow the density mode.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4179:4",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:3f4765e98ac819b5531ccf5a98a702ab1172f63f/-1:-1",
+              "targetVariableName": "felt/space/25",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "xl": {
+          "$type": "dimension",
+          "$value": {
+            "value": 24,
+            "unit": "px"
+          },
+          "$description": "Use to set extra large padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Default matches the Semantic units felt/space/xl and does not change on its own. Compact and Spacious follow the density mode.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4179:7",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:78fa542dd9a5750bd36389f9c3543e39f8cfc550/-1:-1",
+              "targetVariableName": "felt/space/50",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "xs": {
+          "$type": "dimension",
+          "$value": {
+            "value": 3,
+            "unit": "px"
+          },
+          "$description": "Use to set extra small padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Default matches the Semantic units felt/space/xs and does not change on its own. Compact and Spacious follow the density mode.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4179:3",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:1c1a3662ac2a603c86be7ca21bc22bffcfcbf053/-1:-1",
+              "targetVariableName": "felt/space/15",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "xxl": {
+          "$type": "dimension",
+          "$value": {
+            "value": 32,
+            "unit": "px"
+          },
+          "$description": "Use to set extra large padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Default matches the Semantic units felt/space/xxl and does not change on its own. Compact and Spacious follow the density mode.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4179:8",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:fb680cdc871d2a69147aa1595f0ef84927c4aebc/-1:-1",
+              "targetVariableName": "felt/space/60",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "xxs": {
+          "$type": "dimension",
+          "$value": {
+            "value": 2,
+            "unit": "px"
+          },
+          "$description": "Use to set extra-extra small padding within elements or spacing between elements. Always check to see if a more specific space token exists (e.g., space.gap.* or space.interactive.*) before applying this generic space token. Default matches the Semantic units felt/space/xxs and does not change on its own. Compact and Spacious follow the density mode.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4179:2",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:d5ac1db69169dcac8d52f116c77ee85d8b479d9b/-1:-1",
+              "targetVariableName": "felt/space/10",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        }
+      },
+      "text-decoration": {
+        "link": {
+          "offset": {
+            "$type": "dimension",
+            "$value": {
+              "value": 3,
+              "unit": "px"
+            },
+            "$description": "Use to set the offset distance for link text decorations so the underline does not collide with glyphs. Pair with text-decoration.link.line and text-decoration.link.style. Default matches the Semantic units felt/text-decoration/link/offset and does not change on its own. Compact and Spacious follow the density mode.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4179:23",
+              "com.figma.scopes": [
+                "GAP"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1c1a3662ac2a603c86be7ca21bc22bffcfcbf053/-1:-1",
+                "targetVariableName": "felt/space/15",
+                "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Compact"
+  }
+}

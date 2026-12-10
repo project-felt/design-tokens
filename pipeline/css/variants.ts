@@ -10,6 +10,7 @@ import type {
 import { header } from '../formats.js';
 import {
   collectionKey,
+  comparePaths,
   cssName,
   cssValue,
   findToken,
@@ -70,21 +71,6 @@ function modeValue(
 }
 
 /**
- * Applies an optional namespace to a generated custom-property name. Global
- * variants override base tokens; namespaced variants declare plane-specific
- * properties such as `--felt-density-border-radius-md`.
- * @param name - Base custom-property name.
- * @param namespace - Optional namespace such as `density` or `mode`.
- * @returns The name to emit.
- */
-const variantName = (name: string, namespace?: string): string => {
-  if (!namespace) return name;
-  return name.startsWith('felt-')
-    ? `felt-${namespace}-${name.slice('felt-'.length)}`
-    : `${namespace}-${name}`;
-};
-
-/**
  * Resolves the density name for a mode unit.
  * @param densityByMode - Map of source mode name to density name.
  * @param mode - Mode being built.
@@ -113,29 +99,33 @@ function densityNameFor(
  * @param mode - Mode configuration.
  * @param index - Token index.
  * @param densityByMode - Map of source mode name to density name.
- * @param namespace - Optional namespace for the emitted custom properties.
  * @returns Number of distinct token paths emitted.
  */
 function buildMode(
   mode: Mode,
   index: TokenIndex,
   densityByMode: Map<string, string>,
-  namespace?: string,
 ): number {
   const selector = `[data-felt-mode="${mode.name}"]`;
-  const blocks = new Map<string, Map<string, string>>();
+  type Entry = { value: string; path: string[] };
+  const blocks = new Map<string, Map<string, Entry>>();
 
-  const add = (blockSelector: string, name: string, value: string): void => {
+  const add = (
+    blockSelector: string,
+    name: string,
+    value: string,
+    path: string[],
+  ): void => {
     let declarations = blocks.get(blockSelector);
     if (!declarations) {
       declarations = new Map();
       blocks.set(blockSelector, declarations);
     }
     const existing = declarations.get(name);
-    if (existing && existing !== value) {
+    if (existing && existing.value !== value) {
       throw new Error(`Mode "${mode.name}" defines --${name} twice`);
     }
-    declarations.set(name, value);
+    declarations.set(name, { value, path });
   };
 
   const overrides = new Map<string, Set<string>>();
@@ -183,15 +173,11 @@ function buildMode(
         if (!scoped && !darkScoped) continue;
 
         const name = cssName(path);
-        const onLight = variantName(`${name}-on-light`, namespace);
-        const onDark = variantName(`${name}-on-dark`, namespace);
-        add(selector, onLight, modeValue(collection, light, path, index));
-        add(selector, onDark, modeValue(collection, dark, path, index));
-        add(
-          selector,
-          variantName(name, namespace),
-          `light-dark(var(--${onLight}), var(--${onDark}))`,
-        );
+        const onLight = `${name}-on-light`;
+        const onDark = `${name}-on-dark`;
+        add(selector, onLight, modeValue(collection, light, path, index), path);
+        add(selector, onDark, modeValue(collection, dark, path, index), path);
+        add(selector, name, `light-dark(var(--${onLight}), var(--${onDark}))`, path);
       }
     } else if (collection.role === 'unit') {
       const defaultMode =
@@ -216,8 +202,9 @@ function buildMode(
           if (!findToken(index, collection.name, sourceMode.name, path)) continue;
           add(
             blockSelector,
-            variantName(cssName(path), namespace),
+            cssName(path),
             modeValue(collection, sourceMode, path, index),
+            path,
           );
         }
       }
@@ -225,11 +212,13 @@ function buildMode(
   }
 
   const rules = [...blocks].map(([blockSelector, declarations]) => {
-    const lines = [...declarations].map(([name, value]) => `    --${name}: ${value};`);
+    const lines = [...declarations]
+      .sort(([, left], [, right]) => comparePaths(left.path, right.path))
+      .map(([name, { value }]) => `    --${name}: ${value};`);
     return `  ${blockSelector} {\n${lines.join('\n')}\n  }`;
   });
   const body = `@layer mode.${mode.name} {\n${rules.join('\n\n')}\n}`;
-  writeVariant(`modes/${mode.name}${namespace ? '-namespaced' : ''}.css`, body);
+  writeVariant(`modes/${mode.name}.css`, body);
   return paths.size;
 }
 
@@ -255,8 +244,8 @@ function densityOverrides(mode: CollectionMode, base: CollectionMode): Set<strin
  * Expands density overrides with every token that transitively aliases one.
  * A token such as `space.interactive.horizontal.action` keeps the same
  * reference in every density, so it never appears as a direct override, yet it
- * still resolves to a density-sensitive value. The namespaced plane needs the
- * complete closure because it cannot rely on the base tokens being redefined.
+ * still resolves to a density-sensitive value. Each density file emits the
+ * complete closure so it never relies on the base tokens being redefined.
  * @param seed - Directly overridden token keys.
  * @param sources - Collections to search for referencing tokens.
  * @returns Complete density-sensitive token key set.
@@ -289,32 +278,15 @@ function expandDensityClosure(
 }
 
 /**
- * Creates a reference rewriter that points namespaced-plane references at their
- * own definitions. References outside the density closure stay on the base
- * plane, which every density shares.
- * @param closure - Density-sensitive token keys.
- * @param namespace - Plane namespace.
- * @returns Rewrite function for referenced custom-property names.
- */
-function closureReference(
-  closure: Set<string>,
-  namespace: string,
-): (name: string) => string {
-  const names = new Set([...closure].map((key) => cssName(key.split('.'))));
-  return (name) => (names.has(name) ? variantName(name, namespace) : name);
-}
-
-/**
- * Builds one density file pair. The non-namespaced file contains only direct
- * overrides because it redefines the referenced base tokens in the same block.
- * The namespaced file emits the whole density closure so every density-sensitive
- * `--felt-density-*` key exists and resolves through the namespace.
+ * Builds one density file from the complete density-sensitive set. Values are
+ * emitted under their exported `--felt-density-*` names, so a scoped density
+ * resolves entirely through its own tokens.
  * @param density - Density configuration.
  * @param base - Base density collection mode.
  * @param mode - Density collection mode.
  * @param closure - Density-sensitive token keys shared by every density.
  * @param index - Token index.
- * @returns Emitted token counts for the plain and namespaced planes.
+ * @returns Number of emitted token paths.
  */
 function buildDensity(
   density: Density,
@@ -322,7 +294,7 @@ function buildDensity(
   mode: CollectionMode,
   closure: Set<string>,
   index: TokenIndex,
-): { plain: number; namespaced: number } {
+): number {
   const orderedTokens = (keys: Set<string>): Token[] => {
     const result: Token[] = [];
     const seen = new Set<string>();
@@ -336,33 +308,16 @@ function buildDensity(
     return result;
   };
 
-  const declarations = (
-    keys: Set<string>,
-    namespace?: string,
-    reference?: (name: string) => string,
-  ): string[] =>
-    orderedTokens(keys).map(
-      (token) =>
-        `    --${variantName(cssName(token.path), namespace)}: ${cssValue(token, index, {
-          reference,
-        })};`,
-    );
+  const declarations = orderedTokens(closure)
+    .sort((left, right) => comparePaths(left.path, right.path))
+    .map((token) => `    --${cssName(token.path)}: ${cssValue(token, index)};`);
 
   const selector = `[data-felt-density="${density.name}"]`;
-
-  const plain = declarations(densityOverrides(mode, base));
   writeVariant(
     `density/${density.name}.css`,
-    `@layer density {\n  ${selector} {\n${plain.join('\n')}\n  }\n}`,
+    `@layer density {\n  ${selector} {\n${declarations.join('\n')}\n  }\n}`,
   );
-
-  const namespaced = declarations(closure, 'density', closureReference(closure, 'density'));
-  writeVariant(
-    `density/${density.name}-namespaced.css`,
-    `@layer density {\n  ${selector} {\n${namespaced.join('\n')}\n  }\n}`,
-  );
-
-  return { plain: plain.length, namespaced: namespaced.length };
+  return declarations.length;
 }
 
 /**
@@ -382,7 +337,6 @@ export function emitVariants(
   const modes: Record<string, number> = {};
   for (const mode of config.modes) {
     modes[mode.name] = buildMode(mode, index, densityByMode);
-    modes[`${mode.name}-namespaced`] = buildMode(mode, index, densityByMode, 'mode');
   }
 
   const baseModeFor = (collection: string): string => {
@@ -399,9 +353,9 @@ export function emitVariants(
     return entry;
   };
 
-  // Every density namespaced plane shares the union of what either density
-  // overrides, plus everything that aliases those tokens, so the key set is
-  // stable across density values.
+  // Every density file shares the union of what either density overrides, plus
+  // everything that aliases those tokens, so the key set is stable across
+  // density values.
   const clusters = new Map<string, Density[]>();
   for (const density of config.densities) {
     const entries = clusters.get(density.collection) ?? [];
@@ -428,9 +382,7 @@ export function emitVariants(
     const mode = collectionMode(density.collection, density.source.name);
     const closure = closures.get(density.collection);
     if (!closure) throw new Error(`Missing density closure for "${density.collection}"`);
-    const counts = buildDensity(density, base, mode, closure, index);
-    densities[density.name] = counts.plain;
-    densities[`${density.name}-namespaced`] = counts.namespaced;
+    densities[density.name] = buildDensity(density, base, mode, closure, index);
   }
 
   return { modes, densities };

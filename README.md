@@ -26,11 +26,12 @@ The Figma export is kept verbatim: one folder per collection, one file per sourc
 tokens/figma/
 ├── Primitives/Value.tokens.json
 ├── Semantic colors/{Light,Dark}.tokens.json
-├── Semantic units/{Default,Compact,Spacious}.tokens.json
+├── Semantic units/Default.tokens.json
+├── Density/{Default,Compact,Spacious}.tokens.json
 ├── Semantic motion/Mode 1.tokens.json
 ├── High contrast colors/{Light,Dark}.tokens.json
 ├── Glass colors/{Light,Dark}.tokens.json
-└── High contrast units/{Default,Compact,Spacious}.tokens.json
+└── High contrast units/Default.tokens.json
 ```
 
 `tokens.config.yaml` decides which collections are built and how. A collection with one
@@ -49,6 +50,9 @@ base:
   - name: Semantic units
     role: unit
     density: Default
+  - name: Density
+    role: density
+    density: Default
 
 modes:
   - name: glass
@@ -61,16 +65,21 @@ modes:
         role: color
       - name: High contrast units
         role: unit
-        densities: [Default, Compact, Spacious]
+        density: Default
 
 densities:
   - name: compact
-    collection: Semantic units
+    collection: Density
     density: Compact
   - name: spacious
-    collection: Semantic units
+    collection: Density
     density: Spacious
 ```
+
+`Density` is a source-only collection: it exports its tokens under `felt/density/*`, so
+the density files define `--felt-density-*` properties. Its `Default` mode is used as the
+comparison baseline but is not emitted — those values would only repeat the semantic
+defaults. Without `data-felt-density`, components use the base tokens from `global.css`.
 
 ## Generated CSS
 
@@ -79,18 +88,14 @@ dist/css/
 ├── global.css                 base package (primitives + semantics + schemes)
 ├── modes/
 │   ├── glass.css
-│   ├── glass-namespaced.css
-│   ├── high-contrast.css
-│   └── high-contrast-namespaced.css
+│   └── high-contrast.css
 └── density/
     ├── compact.css
-    ├── compact-namespaced.css
-    ├── spacious.css
-    └── spacious-namespaced.css
+    └── spacious.css
 ```
 
-Load `global.css` first. Modes and densities only override base tokens, so they depend
-on it:
+Load `global.css` first. Modes override base tokens and density files define
+`--felt-density-*` tokens, so both depend on it:
 
 ```css
 @import "./dist/css/global.css";
@@ -109,7 +114,9 @@ by `global.css`.
 
 Unit tokens are grouped into sublayers by category:
 `semantic.border-radius`, `semantic.border-width`, `semantic.font-size`,
-`semantic.space-fixed`, and so on. Primitives are grouped one level deep:
+`semantic.icon-size`, and so on. Categories that also hold tokens directly, such as
+`semantic.space`, keep a single sublayer for the whole category. Primitives are grouped
+one level deep:
 `primitive.color`, `primitive.border`, `primitive.font`, `primitive.space`,
 `primitive.effect`, `primitive.glyph`, `primitive.layout`, `primitive.opacity`,
 `primitive.duration`, `primitive.easing`.
@@ -136,16 +143,16 @@ Modes are mutually exclusive; density composes with either.
 <html data-felt-mode="glass" data-felt-density="compact">
 ```
 
-Each mode and density also has a `-namespaced` file. Those files declare
-plane-namespaced properties (`--felt-mode-*`, `--felt-density-*`) instead of overriding
-the base names, so consumers opt in explicitly and can compose them.
+Modes are not namespaced: a mode file overrides the base tokens directly under
+`[data-felt-mode="…"]`.
 
-Density namespaced files emit the complete density-sensitive set: every token either
-density overrides, plus every token that aliases one (for example
-`space.interactive.horizontal.action` → `space.fluid.lg`). Their references point at
-`--felt-density-*` targets, so a scoped density resolves entirely through its own plane
-and never falls back to Default. There is no Default namespaced block; without a
-`data-felt-density` attribute components use the base tokens.
+Density is namespaced by the Figma export itself. Each density file declares the
+complete density-sensitive set under `--felt-density-*`: every token the density
+changes, plus every token that aliases one (for example
+`space.interactive.horizontal.action` → `space.lg`). Its references point at
+`--felt-density-*` targets, so a scoped density resolves entirely through its own tokens
+and never falls back to Default. There is no Default density file; without a
+`data-felt-density` attribute components use the base tokens from `global.css`.
 
 ## Token values are references
 

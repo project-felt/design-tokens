@@ -1741,6 +1741,34 @@
       }
     },
     "duration": {
+      "0": {
+        "$type": "duration",
+        "$value": {
+          "value": 0,
+          "unit": "ms"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4399:2",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "5": {
+        "$type": "duration",
+        "$value": {
+          "value": 50,
+          "unit": "ms"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4269:22",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
       "10": {
         "$type": "duration",
         "$value": {
@@ -1763,6 +1791,76 @@
         },
         "$extensions": {
           "com.figma.variableId": "VariableID:2009:614",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "30": {
+        "$type": "duration",
+        "$value": {
+          "value": 300.00001,
+          "unit": "ms"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4269:17",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "40": {
+        "$type": "duration",
+        "$value": {
+          "value": 400.00001,
+          "unit": "ms"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4269:18",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "50": {
+        "$type": "duration",
+        "$value": {
+          "value": 500,
+          "unit": "ms"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4269:19",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "60": {
+        "$type": "duration",
+        "$value": {
+          "value": 600.00002,
+          "unit": "ms"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4269:20",
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "100": {
+        "$type": "duration",
+        "$value": {
+          "value": 7000,
+          "unit": "ms"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4399:3",
           "com.figma.hiddenFromPublishing": true,
           "com.figma.scopes": [
             "ALL_SCOPES"

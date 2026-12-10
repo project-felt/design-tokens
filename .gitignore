@@ -5,3 +5,4 @@ pipeline/**/*.js
 figma-api/**/*.js
 bin/**/*.js
 .DS_Store
+.env

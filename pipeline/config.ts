@@ -2,7 +2,7 @@ import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 
-export type Role = 'primitive' | 'color' | 'unit' | 'motion';
+export type Role = 'primitive' | 'color' | 'unit' | 'motion' | 'density';
 
 export type SourceFile = {
   name: string;
@@ -36,7 +36,7 @@ export type ResolvedConfig = {
 
 export const sourceRoot = 'tokens/figma';
 
-const roles = new Set<Role>(['primitive', 'color', 'unit', 'motion']);
+const roles = new Set<Role>(['primitive', 'color', 'unit', 'motion', 'density']);
 const modeFilePattern = /\.tokens\.json$/;
 
 function fail(message: string): never {
@@ -270,7 +270,9 @@ export function loadConfig(configPath = 'tokens.config.yaml'): ResolvedConfig {
   });
 
   const baseUnits = new Map(
-    base.filter((entry) => entry.role === 'unit').map((entry) => [entry.name, entry]),
+    base
+      .filter((entry) => entry.role === 'unit' || entry.role === 'density')
+      .map((entry) => [entry.name, entry]),
   );
 
   const rawDensities =

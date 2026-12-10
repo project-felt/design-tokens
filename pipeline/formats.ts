@@ -1,6 +1,7 @@
 import StyleDictionary from 'style-dictionary';
 import {
   collectionKey,
+  comparePaths,
   cssName,
   cssValue,
   isFigmaOnly,
@@ -40,7 +41,9 @@ type Declaration = { path: string[]; declaration: string };
 /**
  * Formats tokens as custom properties inside a named CSS layer. When
  * `groupBy` is set, declarations are split into sublayers named after the
- * first N path segments (for example `semantic.border-radius`).
+ * first N path segments (for example `semantic.border-radius`). Categories
+ * that also hold tokens directly, such as `space`, keep one sublayer for the
+ * whole category.
  * @param args - Style Dictionary formatter arguments.
  * @returns Generated CSS for the configured layer.
  */
@@ -71,16 +74,29 @@ function layerFormat({ dictionary, options }: any): string {
         declaration: `    --${cssName(path)}${nameSuffix}: ${cssValue(raw, index!)};`,
       };
     })
-    .filter((entry: Declaration | null): entry is Declaration => entry !== null);
+    .filter((entry: Declaration | null): entry is Declaration => entry !== null)
+    .sort((left: Declaration, right: Declaration) =>
+      comparePaths(left.path, right.path));
 
   if (!groupBy) {
     const declarations = entries.map((entry) => entry.declaration).join('\n');
     return `${header}\n\n@layer ${layerName} {\n  :root {\n${declarations}\n  }\n}\n`;
   }
 
+  // A category with tokens directly under it (for example `felt/space/lg`)
+  // mixes sizes and subgroups, so all of its tokens share one sublayer named
+  // after the category instead of splitting at the next path segment.
+  const flatCategories = new Set(
+    entries
+      .filter((entry) => entry.path.length <= 1 + groupBy)
+      .map((entry) => entry.path[1]),
+  );
+
   const groups = new Map<string, string[]>();
   for (const entry of entries) {
-    const group = entry.path.slice(1, 1 + groupBy).join('-') || layerName;
+    const group = flatCategories.has(entry.path[1])
+      ? entry.path[1]
+      : entry.path.slice(1, 1 + groupBy).join('-') || layerName;
     const lines = groups.get(group) ?? [];
     lines.push(entry.declaration);
     groups.set(group, lines);

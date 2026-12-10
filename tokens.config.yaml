@@ -6,10 +6,12 @@
 #   color     -> Light/Dark scheme pair (discovered from the folder) as light-dark()
 #   unit      -> source density in the unit layer and density overlays
 #   motion    -> source mode in the motion layer
+#   density   -> density overlays only; the Default mode is not emitted into
+#                global.css because it repeats the semantic defaults
 #
-# Omit a source selector when the collection has one file. Unit collections
-# select their export files by `density` or `densities`; other roles use
-# `source`/`sources`. A CSS mode below can list several densities so each
+# Omit a source selector when the collection has one file. Unit and density
+# collections select their export files by `density` or `densities`; other roles
+# use `source`/`sources`. A CSS mode below can list several densities so each
 # density gets the matching high-contrast values.
 
 base:
@@ -21,6 +23,9 @@ base:
     role: color
   - name: Semantic units
     role: unit
+    density: Default
+  - name: Density
+    role: density
     density: Default
 
 modes:
@@ -34,12 +39,12 @@ modes:
         role: color
       - name: High contrast units
         role: unit
-        densities: [Default, Compact, Spacious]
+        density: Default
 
 densities:
   - name: compact
-    collection: Semantic units
+    collection: Density
     density: Compact
   - name: spacious
-    collection: Semantic units
+    collection: Density
     density: Spacious

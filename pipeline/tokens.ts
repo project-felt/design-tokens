@@ -76,6 +76,113 @@ export function cssName(path: string[]): string {
 
 export const isFigmaOnly = (path: string[]): boolean => path.includes('figma-only');
 
+const sizeOrder: Record<string, number> = {
+  '3xs': -3,
+  '2xs': -2,
+  xxs: -2,
+  xs: -1,
+  sm: 1,
+  md: 2,
+  lg: 3,
+  xl: 4,
+  xxl: 5,
+  '2xl': 5,
+  '3xl': 6,
+  '4xl': 7,
+  '5xl': 8,
+  '6xl': 9,
+  '7xl': 10,
+  '8xl': 11,
+  '9xl': 12,
+};
+
+/**
+ * Contextual word orders. A vocabulary applies when one of its trigger
+ * segments appears in the token path; only words present in the vocabulary are
+ * ranked, so unrelated siblings keep their alphabetical order.
+ */
+const wordOrders: Record<string, Record<string, number>> = {
+  weight: { default: 0, medium: 1, bold: 2 },
+  width: { thin: 0, thick: 1, thicker: 2, thickest: 3 },
+  timing: { none: 0, short: 1, default: 2, long: 3 },
+  states: {
+    default: 0,
+    hover: 1,
+    focus: 2,
+    'focus-ring': 2,
+    pressed: 3,
+    selected: 4,
+    disabled: 5,
+  },
+};
+
+/**
+ * Finds the word vocabulary that applies to a segment, using the nearest
+ * trigger segment among its ancestors.
+ * @param ancestors - Path segments before the compared segment.
+ * @returns Word order map, if any.
+ */
+function orderFor(ancestors: string[]): Record<string, number> | undefined {
+  for (let index = ancestors.length - 1; index >= 0; index -= 1) {
+    const segment = ancestors[index].toLowerCase();
+    if (segment === 'weight') return wordOrders.weight;
+    if (segment === 'width') return wordOrders.width;
+    if (segment === 'delay' || segment === 'duration') return wordOrders.timing;
+    if (segment === 'interactive' || segment === 'link') return wordOrders.states;
+  }
+  return undefined;
+}
+
+type SortKey = { kind: number; value: number; text: string };
+
+/**
+ * Classifies a path segment for ordering: t-shirt sizes first in scale order,
+ * then numbers numerically, then words alphabetically.
+ * @param segment - Path segment.
+ * @returns Sort key for the segment.
+ */
+function sortKey(segment: string): SortKey {
+  const text = segment.toLowerCase();
+  if (sizeOrder[text] !== undefined) return { kind: 0, value: sizeOrder[text], text };
+  const value = Number(text);
+  if (text !== '' && Number.isFinite(value)) return { kind: 1, value, text };
+  return { kind: 2, value: 0, text };
+}
+
+/**
+ * Orders token paths for readable CSS: t-shirt sizes (`2xs`…`9xl`) follow their
+ * scale rather than the alphabet, numeric segments sort numerically, ordered
+ * words such as font weights and interaction states follow their context, and
+ * everything else sorts alphabetically.
+ * @param a - First token path.
+ * @param b - Second token path.
+ * @returns Comparison result.
+ */
+export function comparePaths(a: string[], b: string[]): number {
+  const length = Math.min(a.length, b.length);
+  for (let index = 0; index < length; index += 1) {
+    if (a[index] === b[index]) continue;
+    const left = sortKey(a[index]);
+    const right = sortKey(b[index]);
+    if (left.kind !== right.kind) return left.kind - right.kind;
+    if (left.kind === 2) {
+      const order = orderFor(a.slice(0, index));
+      const leftRank = order?.[left.text];
+      const rightRank = order?.[right.text];
+      if (
+        leftRank !== undefined &&
+        rightRank !== undefined &&
+        leftRank !== rightRank
+      ) {
+        return leftRank - rightRank;
+      }
+    }
+    if (left.value !== right.value) return left.value - right.value;
+    return left.text < right.text ? -1 : 1;
+  }
+  return a.length - b.length;
+}
+
 const isObject = (value: unknown): value is Record<string, any> =>
   typeof value === 'object' && value !== null && !Array.isArray(value);
 
@@ -423,26 +530,16 @@ export function rawValue(path: string[], value: unknown, type?: string): string 
   return JSON.stringify(value) ?? '';
 }
 
-export type CssValueOptions = {
-  /**
-   * Rewrites a referenced custom-property name. Namespaced planes use this to
-   * point references at their own plane-specific definitions.
-   */
-  reference?: (name: string) => string;
-};
-
 const referenceName = (
   token: Token,
   index: TokenIndex,
   reference: string,
-  rewrite?: (name: string) => string,
 ): string => {
   const path = toPath(reference);
   if (!index.knownPaths.has(tokenKey(path))) {
     throw new Error(`${token.file}:${token.line} ${token.key}: unknown reference "${reference}"`);
   }
-  const name = cssName(path);
-  return `var(--${rewrite ? rewrite(name) : name})`;
+  return `var(--${cssName(path)})`;
 };
 
 /**
@@ -475,15 +572,9 @@ export function tokenReferences(token: Token): string[] {
  * every semantic token must terminate at a primitive.
  * @param token - Indexed token.
  * @param index - Token index.
- * @param options - Optional reference rewriting for namespaced planes.
  * @returns CSS value text.
  */
-export function cssValue(
-  token: Token,
-  index: TokenIndex,
-  options?: CssValueOptions,
-): string {
-  const rewrite = options?.reference;
+export function cssValue(token: Token, index: TokenIndex): string {
   if (token.isPrimitive) return rawValue(token.path, token.token.$value, token.token.$type);
 
   const composition = composed(token.token);
@@ -494,15 +585,10 @@ export function cssValue(
         `${token.file}:${token.line} ${token.key}: composedColor colorArg must be an alias`,
       );
     }
-    const colorRef = referenceName(token, index, colorArg.alias.targetVariableName, rewrite);
+    const colorRef = referenceName(token, index, colorArg.alias.targetVariableName);
     const opacityArg = composition.opacityArg;
     if (opacityArg?.type === 'alias') {
-      const opacityRef = referenceName(
-        token,
-        index,
-        opacityArg.alias.targetVariableName,
-        rewrite,
-      );
+      const opacityRef = referenceName(token, index, opacityArg.alias.targetVariableName);
       return `color-mix(in srgb, ${colorRef} calc(${opacityRef} * 1%), transparent)`;
     }
     const opacity = Number(opacityArg?.value);
@@ -514,10 +600,10 @@ export function cssValue(
   }
 
   const reference = dtcgReference(token.token);
-  if (reference) return referenceName(token, index, reference, rewrite);
+  if (reference) return referenceName(token, index, reference);
 
   const alias = aliasTarget(token.token);
-  if (alias) return referenceName(token, index, alias, rewrite);
+  if (alias) return referenceName(token, index, alias);
 
   if (isColor(token.token)) {
     throw new Error(

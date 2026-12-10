@@ -1,14 +1,147 @@
 {
   "felt": {
     "motion": {
+      "delay": {
+        "default": {
+          "$type": "duration",
+          "$value": {
+            "value": 100,
+            "unit": "ms"
+          },
+          "$description": "Use to add the default delay before an animation plays. Do not use this in place of a duration token such as motion.duration.fade.default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4279:30",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:024a54b300eb9455b719cca7404d16976410ea37/-1:-1",
+              "targetVariableName": "felt/duration/10",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "long": {
+          "$type": "duration",
+          "$value": {
+            "value": 7000,
+            "unit": "ms"
+          },
+          "$description": "Use to add a long delay before an animation plays (e.g., auto-dismiss timing for alert groups). Prefer this over motion.duration.3xl when the need is wait-then-act, not animate-for-this-long.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4279:31",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:d4ee028d2862e8a7b46e75ac5eef957c09a3c671/-1:-1",
+              "targetVariableName": "felt/duration/100",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "none": {
+          "$type": "duration",
+          "$value": {
+            "value": 0,
+            "unit": "ms"
+          },
+          "$description": "Use to start an animation with no delay. Prefer this when motion should begin immediately with its duration and easing tokens.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4279:29",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:06c77973a4c48df2ac27234d125b3f864645b894/-1:-1",
+              "targetVariableName": "felt/duration/0",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "short": {
+          "$type": "duration",
+          "$value": {
+            "value": 50,
+            "unit": "ms"
+          },
+          "$description": "Use to add a short delay before an animation plays (e.g., staggered micro-animation). Do not use this in place of a duration token.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4279:28",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:bb3cc998c8c4867a75cb9aa6b94a066712d056b3/-1:-1",
+              "targetVariableName": "felt/duration/5",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        }
+      },
       "duration": {
+        "2xl": {
+          "$type": "duration",
+          "$value": {
+            "value": 500,
+            "unit": "ms"
+          },
+          "$description": "Use to set the duration for longer custom length animations. Always defer to more specific duration tokens (e.g., motion.duration.slide-in.long or motion.duration.slide-out/long) before using this generic duration token.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4269:15",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:09834c6bb976d4476e1ff48f8318459d8d3366d2/-1:-1",
+              "targetVariableName": "felt/duration/50",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "3xl": {
+          "$type": "duration",
+          "$value": {
+            "value": 600.00002,
+            "unit": "ms"
+          },
+          "$description": "Use to set a long duration. For timed dismissal (e.g., alert groups), prefer motion.delay.long instead of this duration.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4269:16",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:419c6990a79dbf57190320c4f80762972dccbbde/-1:-1",
+              "targetVariableName": "felt/duration/60",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
         "fade": {
           "default": {
             "$type": "duration",
             "$value": "{felt.motion.duration.md}",
-            "$description": "Use to set the default duration for fading or transitioning an element's background color and/or opacity. Default fades are for medium-sized elements traveling medium distances (e.g., toast alerts). For small, short-travel fades (e.g., buttons), use motion.duration.fade.short.",
+            "$description": "Use to set the default duration for fading or transitioning background color and/or opacity on medium elements with medium travel (e.g., toast alerts). For small control fades, use motion.duration.fade.short. For larger surface fades, use motion.duration.fade.long.",
             "$extensions": {
               "com.figma.variableId": "VariableID:2209:5",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ]
+            }
+          },
+          "long": {
+            "$type": "duration",
+            "$value": "{felt.motion.duration.lg}",
+            "$description": "Use to set a longer duration for fading or transitioning background color and/or opacity on larger surfaces or longer travel. For small controls, use motion.duration.fade.short; for medium surfaces such as toasts, use motion.duration.fade.default.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4443:1625",
               "com.figma.scopes": [
                 "ALL_SCOPES"
               ]
@@ -17,12 +150,67 @@
           "short": {
             "$type": "duration",
             "$value": "{felt.motion.duration.sm}",
-            "$description": "Use to set a short duration for fading or transitioning an element's background color and/or opacity. Short fades are for small elements traveling short distances (e.g., buttons). For medium-distance fades (e.g., toasts), use motion.duration.fade.default.",
+            "$description": "Use to set a short duration for fading or transitioning background color and/or opacity on small controls with short travel (e.g., buttons). For medium surfaces such as toasts or alerts appearing, use motion.duration.fade.default.",
             "$extensions": {
               "com.figma.variableId": "VariableID:2209:6",
               "com.figma.scopes": [
                 "ALL_SCOPES"
               ]
+            }
+          }
+        },
+        "icon": {
+          "default": {
+            "$type": "duration",
+            "$value": "{felt.motion.duration.sm}",
+            "$description": "Use a default duration on an icon that requires a moderately timed transition. Used to define the speed at which an icon may animate. Used on a favoriting star (icon button).",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4451:1627",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ]
+            }
+          },
+          "long": {
+            "$type": "duration",
+            "$value": "{felt.motion.duration.md}",
+            "$description": "Use a long duration on an icon that requires a slow transition. Used to define the speed at which an icon may animate. Used on the settings cog icon (plain menu toggle).",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4451:1628",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ]
+            }
+          },
+          "short": {
+            "$type": "duration",
+            "$value": "{felt.motion.duration.xs}",
+            "$description": "Use a short duration on an icon that requires a fast/snappy transition. Used to define the speed at which an icon may animate. Used on a notification badge (stateful button).",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4451:1626",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ]
+            }
+          }
+        },
+        "lg": {
+          "$type": "duration",
+          "$value": {
+            "value": 300.00001,
+            "unit": "ms"
+          },
+          "$description": "Use to set the duration for longer animations. Always defer to more specific duration tokens (e.g., motion.duration.fade.long) before using this generic duration token.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4269:13",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ca5dcf1c054c7d41a538aefd2b639790467271a3/-1:-1",
+              "targetVariableName": "felt/duration/30",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
             }
           }
         },
@@ -46,6 +234,76 @@
             }
           }
         },
+        "slide-in": {
+          "default": {
+            "$type": "duration",
+            "$value": "{felt.motion.duration.xl}",
+            "$description": "Use to set the default duration for a slide-in that moves an offscreen element into the viewport. Pair enter motion with motion.easing.decelerate.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4265:6",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ]
+            }
+          },
+          "long": {
+            "$type": "duration",
+            "$value": "{felt.motion.duration.2xl}",
+            "$description": "Use to set a longer duration for a slide-in that moves an offscreen element into the viewport. Pair enter motion with motion.easing.decelerate.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4265:7",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ]
+            }
+          },
+          "short": {
+            "$type": "duration",
+            "$value": "{felt.motion.duration.lg}",
+            "$description": "Use to set a short duration for a slide-in that moves an offscreen element into the viewport. For default or long slide-ins, use motion.duration.slide-in.default or motion.duration.slide-in.long. Pair enter motion with motion.easing.decelerate.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4265:5",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ]
+            }
+          }
+        },
+        "slide-out": {
+          "default": {
+            "$type": "duration",
+            "$value": "{felt.motion.duration.xl}",
+            "$description": "Use to set the default duration for a slide-out that moves an element out of the viewport. Pair exit motion with motion.easing.accelerate.port.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4265:10",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ]
+            }
+          },
+          "long": {
+            "$type": "duration",
+            "$value": "{felt.motion.duration.2xl}",
+            "$description": "Use to set a longer duration for a slide-out that moves an element out of the viewport. Pair exit motion with motion.easing.accelerate.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4265:11",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ]
+            }
+          },
+          "short": {
+            "$type": "duration",
+            "$value": "{felt.motion.duration.lg}",
+            "$description": "Use to set a short duration for a slide-out that moves an element out of the viewport. Pair exit motion with motion.easing.accelerate.",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4265:8",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ]
+            }
+          }
+        },
         "sm": {
           "$type": "duration",
           "$value": {
@@ -65,6 +323,46 @@
               "targetVariableSetName": "Primitives"
             }
           }
+        },
+        "xl": {
+          "$type": "duration",
+          "$value": {
+            "value": 400.00001,
+            "unit": "ms"
+          },
+          "$description": "Use to set the duration for longer custom length animations. Always defer to more specific duration tokens (e.g., motion.duration.slide-in.default or motion.duration.side-out.default) before using this generic duration token.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4269:14",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:d2aa1590f1875c2c1c0555c826fba552d802ad10/-1:-1",
+              "targetVariableName": "felt/duration/40",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "xs": {
+          "$type": "duration",
+          "$value": {
+            "value": 50,
+            "unit": "ms"
+          },
+          "$description": "Use to set the duration for the quickest possible animation. Prefer more specific duration tokens such as motion.duration.fade.short when the motion is a fade or opacity change.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:4269:12",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:bb3cc998c8c4867a75cb9aa6b94a066712d056b3/-1:-1",
+              "targetVariableName": "felt/duration/5",
+              "targetVariableSetId": "VariableCollectionId:4480e1be086ee31a576e07093e9bcefb259ac2e0/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
         }
       },
       "easing": {
@@ -76,7 +374,7 @@
             0.7,
             0.2
           ],
-          "$description": "Use to set the timing function for animations that start slowly and accelerate at the end (ease-in). Typically used when elements are collapsing or being removed. Do not use for elements entering a space; use motion.easing.decelerate. For general transitions, use motion.easing.default.",
+          "$description": "Use to set an ease-in timing function for exit/collapse motion (starts slowly, ends quickly). Do not use for enter/expand; use motion.easing.decelerate. For general transitions, use motion.easing.default.",
           "$extensions": {
             "com.figma.variableId": "VariableID:2209:7",
             "com.figma.scopes": [
@@ -98,7 +396,7 @@
             0.2,
             1
           ],
-          "$description": "Use to set the timing function for animations that start quickly and decelerate at the end (ease-out). Typically used when elements are expanding or transitioning into a space. Do not use for collapsing or removal; use motion.easing.accelerate.",
+          "$description": "Use to set an ease-out timing function for enter/expand motion (starts quickly, ends slowly). Do not use for collapse or removal; use motion.easing.accelerate. For general transitions, use motion.easing.default.",
           "$extensions": {
             "com.figma.variableId": "VariableID:2209:9",
             "com.figma.scopes": [
@@ -120,7 +418,7 @@
             0.2,
             1
           ],
-          "$description": "Use to set the timing function for animations that start slowly, speed up, then end slowly (ease-in-out). This is the default motion curve. For exit/collapse motion, prefer motion.easing.accelerate. For enter/expand motion, prefer motion.easing.decelerate.",
+          "$description": "Use to set the default timing function (ease-in-out) for general transitions. For enter/expand motion, prefer motion.easing.decelerate. For exit/collapse motion, prefer motion.easing.accelerate.",
           "$extensions": {
             "com.figma.variableId": "VariableID:2209:8",
             "com.figma.scopes": [
