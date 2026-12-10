@@ -112,11 +112,10 @@ by `global.css`.
 @layer primitive, semantic, scheme, density, mode;
 ```
 
-Unit tokens are grouped into sublayers by category:
-`semantic.border-radius`, `semantic.border-width`, `semantic.font-size`,
-`semantic.icon-size`, and so on. Categories that also hold tokens directly, such as
-`semantic.space`, keep a single sublayer for the whole category. Primitives are grouped
-one level deep:
+Unit tokens are grouped one level deep by category, matching primitives:
+`semantic.border`, `semantic.effect`, `semantic.font`, `semantic.icon`,
+`semantic.layout`, `semantic.space`, and `semantic.text-decoration`. Primitives are
+grouped one level deep:
 `primitive.color`, `primitive.border`, `primitive.font`, `primitive.space`,
 `primitive.effect`, `primitive.glyph`, `primitive.layout`, `primitive.opacity`,
 `primitive.duration`, `primitive.easing`.

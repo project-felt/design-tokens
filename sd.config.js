@@ -42,7 +42,7 @@ for (const collection of config.base) {
       file: mode.file,
       destination,
       layerName: collection.role === 'unit' ? 'semantic' : `semantic.${collection.role}`,
-      groupBy: collection.role === 'unit' ? 2 : undefined,
+      groupBy: collection.role === 'unit' ? 1 : undefined,
     });
     layers.push(destination);
     continue;
